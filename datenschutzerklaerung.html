@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+      crossorigin="anonymous"
+    />
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-min.js"></script>
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-ease-functions-min.js"></script>
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.min.js"
+      integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
+      crossorigin="anonymous"
+    ></script>
+    <link rel="icon" href="icon/flavicon.ico" />
+    <title>methodos e.V.</title>
+  </head>
+  <body onload="init()">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/logo/methodos-logo_sw.png" alt="" />
+      </a>
+      <div class="bar">
+        <label for="btn" class="icon">
+          <span class="fa fa-bars"></span>
+        </label>
+      </div>
+      <input type="checkbox" id="btn" />
+      <ul class="menubar">
+        <li><a href="index.html" class="link">Home</a></li>
+        <li><a href="aktuelles.html" class="link">Aktuelles</a></li>
+        <li>
+          <label for="btn-1" class="show"
+            ><span><a href="ueber_uns.html">Über uns</a></span
+            ><span class="fa fa-plus ico1"></span
+          ></label>
+          <a href="ueber_uns.html">Über uns</a>
+          <input type="checkbox" id="btn-1" class="btn-1" />
+          <ul>
+            <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+            <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+            <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+            <li><a href="ueber_uns.html#/verein">Verein</a></li>
+            <li class="cornerA"><a href="ueber_uns.html#/presse">Presse</a></li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-2" class="show"
+            ><span><a href="mitglieder.html">Mitglieder*innen</a></span
+            ><span class="fa fa-plus ico2"></span
+          ></label>
+          <a href="mitglieder.html">Mitglieder*innen</a>
+          <input type="checkbox" id="btn-2" class="btn-2" />
+          <ul>
+            <li>
+              <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+            </li>
+            <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+            <li class="cornerA">
+              <a href="mitglieder.html#/ehemalige">Ehemalige</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-3" class="show"
+            ><span><a href="unterstuetzen.html">Unterstützen</a></span
+            ><span class="fa fa-plus ico3"></span
+          ></label>
+          <a href="unterstuetzen.html">Unterstützen</a>
+          <input type="checkbox" id="btn-3" class="btn-3" />
+          <ul>
+            <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+            <li>
+              <a href="unterstuetzen.html#/foerdermitglieder*innen"
+                >Fördermitglieder*innen</a
+              >
+            </li>
+            <li class="cornerA">
+              <a href="unterstuetzen.html#/sponsoren">Sponsoren</a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="buecher.html" class="link">Bücher</a></li>
+        <li class="mobile">
+          <a href="mailto:methodos.ev@gmail.com"
+            ><span class="fa fa-envelope-o"></span
+          ></a>
+          <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+            ><span class="fa fa-instagram"></span
+          ></a>
+        </li>
+        <li>
+          <a class="desktop" href="#"><span class="fa fa-link"></span></a>
+          <ul>
+            <li class="iconlist">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope-o"></span
+              ></a>
+            </li>
+            <li class="iconlist cornerA">
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <!-- <div class="parallax-img">
+        <img id="i" class="parallax-img" src="images/startseite.jpg" alt="" />
+      </div> -->
+      <div class="text-wrapper">
+        <h1 class="headline">Datenschutzerklärung</h1>
+      </div>
+      <a class="scroll-down" href="#/main"><span></span></a>
+    </section>
+    <section id="/main" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Datenschutzerklärung</h1>
+          <div class="box-line"></div>
+          <p>
+            Diese Datenschutzerkl&auml;rung kl&auml;rt Sie &uuml;ber die Art,
+            den Umfang und Zweck der Verarbeitung von personenbezogenen Daten
+            (nachfolgend kurz &bdquo;Daten&ldquo;) innerhalb unseres
+            Onlineangebotes und der mit ihm verbundenen Webseiten, Funktionen
+            und Inhalte sowie externen Onlinepr&auml;senzen, wie z.B. unser
+            Social Media Profile auf (nachfolgend gemeinsam bezeichnet als
+            &bdquo;Onlineangebot&ldquo;). Im Hinblick auf die verwendeten
+            Begrifflichkeiten, wie z.B. &bdquo;Verarbeitung&ldquo; oder
+            &bdquo;Verantwortlicher&ldquo; verweisen wir auf die Definitionen im
+            Art. 4 der Datenschutzgrundverordnung (DSGVO).
+          </p>
+          <br />
+          <h3><a name="dsg-general-controller"></a>Verantwortlich</h3>
+          <p>
+            methodos e.V.<br />Haus der Jugend, Uhlandstra&szlig;e 2<br />79102
+            Freiburg<br />Deutschland<br />Postfach: 0729, 79007 Freiburg<br />E-Mail:
+            methodos.ev@gmail.com<br />Link zum Impressum:
+            <a href="http://www.methodos-ev.org/impressum.html"
+              >http://methodos-ev.org/impressum.html</a
+            >
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-general-datatype"></a>Arten der verarbeiteten Daten:
+          </h3>
+          <p>
+            - Bestandsdaten (z.B., Namen, Adressen).<br />- Kontaktdaten (z.B.,
+            E-Mail, Telefonnummern).<br />- Inhaltsdaten (z.B., Texteingaben,
+            Fotografien, Videos).<br />- Nutzungsdaten (z.B., besuchte
+            Webseiten, Interesse an Inhalten, Zugriffszeiten).<br />-
+            Meta-/Kommunikationsdaten (z.B., Ger&auml;te-Informationen,
+            IP-Adressen).
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-general-datasubjects"></a>Kategorien betroffener
+            Personen
+          </h3>
+          <p>
+            Besucher*innen und Nutzer*innen des Onlineangebotes (Nachfolgend
+            bezeichnen wir die betroffenen Personen zusammenfassend auch als
+            &bdquo;Nutzer*innen&ldquo;).
+          </p>
+          <br />
+          <h3><a name="dsg-general-purpose"></a>Zweck der Verarbeitung</h3>
+          <p>
+            - Zurverf&uuml;gungstellung des Onlineangebotes, seiner Funktionen
+            und Inhalte.<br />- Beantwortung von Kontaktanfragen und
+            Kommunikation mit Nutzer*innen.<br />-
+            Sicherheitsma&szlig;nahmen.<br />- Reichweitenmessung/Marketing
+          </p>
+          <br />
+          <h3><a name="dsg-general-terms"></a>Verwendete Begrifflichkeiten</h3>
+          <p>
+            &bdquo;Personenbezogene Daten&ldquo; sind alle Informationen, die
+            sich auf eine identifizierte oder identifizierbare nat&uuml;rliche
+            Person (im Folgenden &bdquo;betroffene Person&ldquo;) beziehen; als
+            identifizierbar wird eine nat&uuml;rliche Person angesehen, die
+            direkt oder indirekt, insbesondere mittels Zuordnung zu einer
+            Kennung wie einem Namen, zu einer Kennnummer, zu Standortdaten, zu
+            einer Online-Kennung (z.B. Cookie) oder zu einem oder mehreren
+            besonderen Merkmalen identifiziert werden kann, die Ausdruck der
+            physischen, physiologischen, genetischen, psychischen,
+            wirtschaftlichen, kulturellen oder sozialen Identit&auml;t dieser
+            nat&uuml;rlichen Person sind.<br /><br />&bdquo;Verarbeitung&ldquo;
+            ist jeder mit oder ohne Hilfe automatisierter Verfahren
+            ausgef&uuml;hrte Vorgang oder jede solche Vorgangsreihe im
+            Zusammenhang mit personenbezogenen Daten. Der Begriff reicht weit
+            und umfasst praktisch jeden Umgang mit Daten.<br /><br />&bdquo;Pseudonymisierung&ldquo;
+            die Verarbeitung personenbezogener Daten in einer Weise, dass die
+            personenbezogenen Daten ohne Hinzuziehung zus&auml;tzlicher
+            Informationen nicht mehr einer spezifischen betroffenen Person
+            zugeordnet werden k&ouml;nnen, sofern diese zus&auml;tzlichen
+            Informationen gesondert aufbewahrt werden und technischen und
+            organisatorischen Ma&szlig;nahmen unterliegen, die
+            gew&auml;hrleisten, dass die personenbezogenen Daten nicht einer
+            identifizierten oder identifizierbaren nat&uuml;rlichen Person
+            zugewiesen werden.<br /><br />&bdquo;Profiling&ldquo; jede Art der
+            automatisierten Verarbeitung personenbezogener Daten, die darin
+            besteht, dass diese personenbezogenen Daten verwendet werden, um
+            bestimmte pers&ouml;nliche Aspekte, die sich auf eine
+            nat&uuml;rliche Person beziehen, zu bewerten, insbesondere um
+            Aspekte bez&uuml;glich Arbeitsleistung, wirtschaftliche Lage,
+            Gesundheit, pers&ouml;nliche Vorlieben, Interessen,
+            Zuverl&auml;ssigkeit, Verhalten, Aufenthaltsort oder Ortswechsel
+            dieser nat&uuml;rlichen Person zu analysieren oder vorherzusagen.<br /><br />Als
+            &bdquo;Verantwortlicher&ldquo; wird die nat&uuml;rliche oder
+            juristische Person, Beh&ouml;rde, Einrichtung oder andere Stelle,
+            die allein oder gemeinsam mit anderen &uuml;ber die Zwecke und
+            Mittel der Verarbeitung von personenbezogenen Daten entscheidet,
+            bezeichnet.<br /><br />&bdquo;Auftragsverarbeiter&ldquo; eine
+            nat&uuml;rliche oder juristische Person, Beh&ouml;rde, Einrichtung
+            oder andere Stelle, die personenbezogene Daten im Auftrag des
+            Verantwortlichen verarbeitet.
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-general-legalbasis"></a>Ma&szlig;gebliche
+            Rechtsgrundlagen
+          </h3>
+          <p>
+            Nach Ma&szlig;gabe des Art. 13 DSGVO teilen wir Ihnen die
+            Rechtsgrundlagen unserer Datenverarbeitungen mit. Sofern die
+            Rechtsgrundlage in der Datenschutzerkl&auml;rung nicht genannt wird,
+            gilt Folgendes: Die Rechtsgrundlage f&uuml;r die Einholung von
+            Einwilligungen ist Art. 6 Abs. 1 lit. a und Art. 7 DSGVO, die
+            Rechtsgrundlage f&uuml;r die Verarbeitung zur Erf&uuml;llung unserer
+            Leistungen und Durchf&uuml;hrung vertraglicher Ma&szlig;nahmen sowie
+            Beantwortung von Anfragen ist Art. 6 Abs. 1 lit. b DSGVO, die
+            Rechtsgrundlage f&uuml;r die Verarbeitung zur Erf&uuml;llung unserer
+            rechtlichen Verpflichtungen ist Art. 6 Abs. 1 lit. c DSGVO, und die
+            Rechtsgrundlage f&uuml;r die Verarbeitung zur Wahrung unserer
+            berechtigten Interessen ist Art. 6 Abs. 1 lit. f DSGVO. F&uuml;r den
+            Fall, dass lebenswichtige Interessen der betroffenen Person oder
+            einer anderen nat&uuml;rlichen Person eine Verarbeitung
+            personenbezogener Daten erforderlich machen, dient Art. 6 Abs. 1
+            lit. d DSGVO als Rechtsgrundlage.
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-general-securitymeasures"></a
+            >Sicherheitsma&szlig;nahmen
+          </h3>
+          <p>
+            Wir treffen nach Ma&szlig;gabe des Art. 32 DSGVO unter
+            Ber&uuml;cksichtigung des Stands der Technik, der
+            Implementierungskosten und der Art, des Umfangs, der Umst&auml;nde
+            und der Zwecke der Verarbeitung sowie der unterschiedlichen
+            Eintrittswahrscheinlichkeit und Schwere des Risikos f&uuml;r die
+            Rechte und Freiheiten nat&uuml;rlicher Personen, geeignete
+            technische und organisatorische Ma&szlig;nahmen, um ein dem Risiko
+            angemessenes Schutzniveau zu gew&auml;hrleisten.<br /><br />Zu den
+            Ma&szlig;nahmen geh&ouml;ren insbesondere die Sicherung der
+            Vertraulichkeit, Integrit&auml;t und Verf&uuml;gbarkeit von Daten
+            durch Kontrolle des physischen Zugangs zu den Daten, als auch des
+            sie betreffenden Zugriffs, der Eingabe, Weitergabe, der Sicherung
+            der Verf&uuml;gbarkeit und ihrer Trennung. Des Weiteren haben wir
+            Verfahren eingerichtet, die eine Wahrnehmung von Betroffenenrechten,
+            L&ouml;schung von Daten und Reaktion auf Gef&auml;hrdung der Daten
+            gew&auml;hrleisten. Ferner ber&uuml;cksichtigen wir den Schutz
+            personenbezogener Daten bereits bei der Entwicklung, bzw. Auswahl
+            von Hardware, Software sowie Verfahren, entsprechend dem Prinzip des
+            Datenschutzes durch Technikgestaltung und durch
+            datenschutzfreundliche Voreinstellungen (Art. 25 DSGVO).
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-general-coprocessing"></a>Zusammenarbeit mit
+            Auftragsverarbeitern und Dritten
+          </h3>
+          <p>
+            Sofern wir im Rahmen unserer Verarbeitung Daten gegen&uuml;ber
+            anderen Personen und Unternehmen (Auftragsverarbeitern oder Dritten)
+            offenbaren, sie an diese &uuml;bermitteln oder ihnen sonst Zugriff
+            auf die Daten gew&auml;hren, erfolgt dies nur auf Grundlage einer
+            gesetzlichen Erlaubnis (z.B. wenn eine &Uuml;bermittlung der Daten
+            an Dritte, wie an Zahlungsdienstleister, gem. Art. 6 Abs. 1 lit. b
+            DSGVO zur Vertragserf&uuml;llung erforderlich ist), Sie eingewilligt
+            haben, eine rechtliche Verpflichtung dies vorsieht oder auf
+            Grundlage unserer berechtigten Interessen (z.B. beim Einsatz von
+            Beauftragten, Webhostern, etc.).<br /><br />Sofern wir Dritte mit
+            der Verarbeitung von Daten auf Grundlage eines sog.
+            &bdquo;Auftragsverarbeitungsvertrages&ldquo; beauftragen, geschieht
+            dies auf Grundlage des Art. 28 DSGVO.
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-general-thirdparty"></a>&Uuml;bermittlungen in
+            Drittl&auml;nder
+          </h3>
+          <p>
+            Sofern wir Daten in einem Drittland (d.h. au&szlig;erhalb der
+            Europ&auml;ischen Union (EU) oder des Europ&auml;ischen
+            Wirtschaftsraums (EWR)) verarbeiten oder dies im Rahmen der
+            Inanspruchnahme von Diensten Dritter oder Offenlegung, bzw.
+            &Uuml;bermittlung von Daten an Dritte geschieht, erfolgt dies nur,
+            wenn es zur Erf&uuml;llung unserer (vor)vertraglichen Pflichten, auf
+            Grundlage Ihrer Einwilligung, aufgrund einer rechtlichen
+            Verpflichtung oder auf Grundlage unserer berechtigten Interessen
+            geschieht. Vorbehaltlich gesetzlicher oder vertraglicher
+            Erlaubnisse, verarbeiten oder lassen wir die Daten in einem
+            Drittland nur beim Vorliegen der besonderen Voraussetzungen der Art.
+            44 ff. DSGVO verarbeiten. D.h. die Verarbeitung erfolgt z.B. auf
+            Grundlage besonderer Garantien, wie der offiziell anerkannten
+            Feststellung eines der EU entsprechenden Datenschutzniveaus (z.B.
+            f&uuml;r die USA durch das &bdquo;Privacy Shield&ldquo;) oder
+            Beachtung offiziell anerkannter spezieller vertraglicher
+            Verpflichtungen (so genannte
+            &bdquo;Standardvertragsklauseln&ldquo;).
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-general-rightssubject"></a>Rechte der betroffenen
+            Personen
+          </h3>
+          <p>
+            Sie haben das Recht, eine Best&auml;tigung dar&uuml;ber zu
+            verlangen, ob betreffende Daten verarbeitet werden und auf Auskunft
+            &uuml;ber diese Daten sowie auf weitere Informationen und Kopie der
+            Daten entsprechend Art. 15 DSGVO.<br /><br />Sie haben entsprechend.
+            Art. 16 DSGVO das Recht, die Vervollst&auml;ndigung der Sie
+            betreffenden Daten oder die Berichtigung der Sie betreffenden
+            unrichtigen Daten zu verlangen.<br /><br />Sie haben nach
+            Ma&szlig;gabe des Art. 17 DSGVO das Recht zu verlangen, dass
+            betreffende Daten unverz&uuml;glich gel&ouml;scht werden, bzw.
+            alternativ nach Ma&szlig;gabe des Art. 18 DSGVO eine
+            Einschr&auml;nkung der Verarbeitung der Daten zu verlangen.<br /><br />Sie
+            haben das Recht zu verlangen, dass die Sie betreffenden Daten, die
+            Sie uns bereitgestellt haben nach Ma&szlig;gabe des Art. 20 DSGVO zu
+            erhalten und deren &Uuml;bermittlung an andere Verantwortliche zu
+            fordern.<br /><br />Sie haben ferner gem. Art. 77 DSGVO das Recht,
+            eine Beschwerde bei der zust&auml;ndigen Aufsichtsbeh&ouml;rde
+            einzureichen.
+          </p>
+          <br />
+          <h3><a name="dsg-general-revokeconsent"></a>Widerrufsrecht</h3>
+          <p>
+            Sie haben das Recht, erteilte Einwilligungen gem. Art. 7 Abs. 3
+            DSGVO mit Wirkung f&uuml;r die Zukunft zu widerrufen
+          </p>
+          <br />
+          <h3><a name="dsg-general-object"></a>Widerspruchsrecht</h3>
+          <p>
+            Sie k&ouml;nnen der k&uuml;nftigen Verarbeitung der Sie betreffenden
+            Daten nach Ma&szlig;gabe des Art. 21 DSGVO jederzeit widersprechen.
+            Der Widerspruch kann insbesondere gegen die Verarbeitung f&uuml;r
+            Zwecke der Direktwerbung erfolgen.
+          </p>
+          <h3>
+            <br />
+            <a name="dsg-general-cookies"></a>Cookies und Widerspruchsrecht bei
+            Direktwerbung
+          </h3>
+          <p>
+            Als &bdquo;Cookies&ldquo; werden kleine Dateien bezeichnet, die auf
+            Rechnern der Nutzer gespeichert werden. Innerhalb der Cookies
+            k&ouml;nnen unterschiedliche Angaben gespeichert werden. Ein Cookie
+            dient prim&auml;r dazu, die Angaben zu einem Nutzer (bzw. dem
+            Ger&auml;t auf dem das Cookie gespeichert ist) w&auml;hrend oder
+            auch nach seinem Besuch innerhalb eines Onlineangebotes zu
+            speichern. Als tempor&auml;re Cookies, bzw.
+            &bdquo;Session-Cookies&ldquo; oder &bdquo;transiente Cookies&ldquo;,
+            werden Cookies bezeichnet, die gel&ouml;scht werden, nachdem ein
+            Nutzer ein Onlineangebot verl&auml;sst und seinen Browser
+            schlie&szlig;t. In einem solchen Cookie kann z.B. der Inhalt eines
+            Warenkorbs in einem Onlineshop oder ein Login-Status gespeichert
+            werden. Als &bdquo;permanent&ldquo; oder &bdquo;persistent&ldquo;
+            werden Cookies bezeichnet, die auch nach dem Schlie&szlig;en des
+            Browsers gespeichert bleiben. So kann z.B. der Login-Status
+            gespeichert werden, wenn die Nutzer diese nach mehreren Tagen
+            aufsuchen. Ebenso k&ouml;nnen in einem solchen Cookie die Interessen
+            der Nutzer gespeichert werden, die f&uuml;r Reichweitenmessung oder
+            Marketingzwecke verwendet werden. Als
+            &bdquo;Third-Party-Cookie&ldquo; werden Cookies bezeichnet, die von
+            anderen Anbietern als dem Verantwortlichen, der das Onlineangebot
+            betreibt, angeboten werden (andernfalls, wenn es nur dessen Cookies
+            sind spricht man von &bdquo;First-Party Cookies&ldquo;).<br /><br />Wir
+            k&ouml;nnen tempor&auml;re und permanente Cookies einsetzen und
+            kl&auml;ren hier&uuml;ber im Rahmen unserer
+            Datenschutzerkl&auml;rung auf.<br /><br />Falls die Nutzer nicht
+            m&ouml;chten, dass Cookies auf ihrem Rechner gespeichert werden,
+            werden sie gebeten die entsprechende Option in den
+            Systemeinstellungen ihres Browsers zu deaktivieren. Gespeicherte
+            Cookies k&ouml;nnen in den Systemeinstellungen des Browsers
+            gel&ouml;scht werden. Der Ausschluss von Cookies kann zu
+            Funktionseinschr&auml;nkungen dieses Onlineangebotes f&uuml;hren.<br /><br />Ein
+            genereller Widerspruch gegen den Einsatz der zu Zwecken des
+            Onlinemarketing eingesetzten Cookies kann bei einer Vielzahl der
+            Dienste, vor allem im Fall des Trackings, &uuml;ber die
+            US-amerikanische Seite
+            <a href="http://www.aboutads.info/choices/"
+              >http://www.aboutads.info/choices/</a
+            >
+            oder die EU-Seite
+            <a href="http://www.youronlinechoices.com/"
+              >http://www.youronlinechoices.com/</a
+            >
+            erkl&auml;rt werden. Des Weiteren kann die Speicherung von Cookies
+            mittels deren Abschaltung in den Einstellungen des Browsers erreicht
+            werden. Bitte beachten Sie, dass dann gegebenenfalls nicht alle
+            Funktionen dieses Onlineangebotes genutzt werden k&ouml;nnen.
+          </p>
+          <br />
+          <h3><a name="dsg-general-erasure"></a>L&ouml;schung von Daten</h3>
+          <p>
+            Die von uns verarbeiteten Daten werden nach Ma&szlig;gabe der Art.
+            17 und 18 DSGVO gel&ouml;scht oder in ihrer Verarbeitung
+            eingeschr&auml;nkt. Sofern nicht im Rahmen dieser
+            Datenschutzerkl&auml;rung ausdr&uuml;cklich angegeben, werden die
+            bei uns gespeicherten Daten gel&ouml;scht, sobald sie f&uuml;r ihre
+            Zweckbestimmung nicht mehr erforderlich sind und der L&ouml;schung
+            keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Sofern die
+            Daten nicht gel&ouml;scht werden, weil sie f&uuml;r andere und
+            gesetzlich zul&auml;ssige Zwecke erforderlich sind, wird deren
+            Verarbeitung eingeschr&auml;nkt. D.h. die Daten werden gesperrt und
+            nicht f&uuml;r andere Zwecke verarbeitet. Das gilt z.B. f&uuml;r
+            Daten, die aus handels- oder steuerrechtlichen Gr&uuml;nden
+            aufbewahrt werden m&uuml;ssen.<br /><br />Nach gesetzlichen Vorgaben
+            in Deutschland, erfolgt die Aufbewahrung insbesondere f&uuml;r 10
+            Jahre gem&auml;&szlig; &sect;&sect; 147 Abs. 1 AO, 257 Abs. 1 Nr. 1
+            und 4, Abs. 4 HGB (B&uuml;cher, Aufzeichnungen, Lageberichte,
+            Buchungsbelege, Handelsb&uuml;cher, f&uuml;r Besteuerung relevanter
+            Unterlagen, etc.) und 6 Jahre gem&auml;&szlig; &sect; 257 Abs. 1 Nr.
+            2 und 3, Abs. 4 HGB (Handelsbriefe).<br /><br />Nach gesetzlichen
+            Vorgaben in &Ouml;sterreich erfolgt die Aufbewahrung insbesondere
+            f&uuml;r 7 J gem&auml;&szlig; &sect; 132 Abs. 1 BAO
+            (Buchhaltungsunterlagen, Belege/Rechnungen, Konten, Belege,
+            Gesch&auml;ftspapiere, Aufstellung der Einnahmen und Ausgaben,
+            etc.), f&uuml;r 22 Jahre im Zusammenhang mit Grundst&uuml;cken und
+            f&uuml;r 10 Jahre bei Unterlagen im Zusammenhang mit elektronisch
+            erbrachten Leistungen, Telekommunikations-, Rundfunk- und
+            Fernsehleistungen, die an Nichtunternehmer in EU-Mitgliedstaaten
+            erbracht werden und f&uuml;r die der Mini-One-Stop-Shop (MOSS) in
+            Anspruch genommen wird.
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-organisation"></a>Erbringung unserer satzungs- und
+            gesch&auml;ftsgem&auml;&szlig;en Leistungen
+          </h3>
+          <p>
+            Wir verarbeiten die Daten unserer Mitglieder, Unterst&uuml;tzer,
+            Interessenten, Kunden oder sonstiger Personen entsprechend Art. 6
+            Abs. 1 lit. b. DSGVO, sofern wir ihnen gegen&uuml;ber vertragliche
+            Leistungen anbieten oder im Rahmen bestehender gesch&auml;ftlicher
+            Beziehung, z.B. gegen&uuml;ber Mitgliedern, t&auml;tig werden oder
+            selbst Empf&auml;nger von Leistungen und Zuwendungen sind. Im
+            &Uuml;brigen verarbeiten wir die Daten betroffener Personen gem.
+            Art. 6 Abs. 1 lit. f. DSGVO auf Grundlage unserer berechtigten
+            Interessen, z.B. wenn es sich um administrative Aufgaben oder
+            &Ouml;ffentlichkeitsarbeit handelt.<br /><br />Die hierbei
+            verarbeiteten Daten, die Art, der Umfang und der Zweck und die
+            Erforderlichkeit ihrer Verarbeitung bestimmen sich nach dem
+            zugrundeliegenden Vertragsverh&auml;ltnis. Dazu geh&ouml;ren
+            grunds&auml;tzlich Bestands- und Stammdaten der Personen (z.B.,
+            Name, Adresse, etc.), als auch die Kontaktdaten (z.B.,
+            E-Mailadresse, Telefon, etc.), die Vertragsdaten (z.B., in Anspruch
+            genommene Leistungen, mitgeteilte Inhalte und Informationen, Namen
+            von Kontaktpersonen) und sofern wir zahlungspflichtige Leistungen
+            oder Produkte anbieten, Zahlungsdaten (z.B., Bankverbindung,
+            Zahlungshistorie, etc.).<br /><br />Wir l&ouml;schen Daten, die zur
+            Erbringung unserer satzungs- und gesch&auml;ftsm&auml;&szlig;igen
+            Zwecke nicht mehr erforderlich sind. Dies bestimmt sich entsprechend
+            der jeweiligen Aufgaben und vertraglichen Beziehungen. Im Fall
+            gesch&auml;ftlicher Verarbeitung bewahren wir die Daten so lange
+            auf, wie sie zur Gesch&auml;ftsabwicklung, als auch im Hinblick auf
+            etwaige Gew&auml;hrleistungs- oder Haftungspflichten relevant sein
+            k&ouml;nnen. Die Erforderlichkeit der Aufbewahrung der Daten wird
+            alle drei Jahre &uuml;berpr&uuml;ft; im &Uuml;brigen gelten die
+            gesetzlichen Aufbewahrungspflichten.
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-affiliate-general"></a>Teilnahme an
+            Affiliate-Partnerprogrammen
+          </h3>
+          <p>
+            Innerhalb unseres Onlineangebotes setzen wir auf Grundlage unserer
+            berechtigten Interessen (d.h. Interesse an der Analyse, Optimierung
+            und wirtschaftlichem Betrieb unseres Onlineangebotes) gem. Art. 6
+            Abs. 1 lit. f DSGVO branchen&uuml;bliche Trackingma&szlig;nahmen
+            ein, soweit diese f&uuml;r den Betrieb des Affiliatesystems
+            erforderlich sind. Nachfolgend kl&auml;ren wir die Nutzer &uuml;ber
+            die technischen Hintergr&uuml;nde auf.<br /><br />Die von unseren
+            Vertragspartnern angebotene Leistungen k&ouml;nnen auch auf anderen
+            Webseiten beworben und verlinkt werden (sog. Affiliate-Links oder
+            After-Buy-Systeme, wenn z.B. Links oder Leistungen Dritter nach
+            einem Vertragsschluss angeboten werden). Die Betreiber der
+            jeweiligen Webseiten erhalten eine Provision, wenn Nutzer den
+            Affiliate-Links folgen und anschlie&szlig;end die Angebote
+            wahrnehmen.<br /><br />Zusammenfassend, ist es f&uuml;r unser
+            Onlineangebot erforderlich, dass wir nachverfolgen k&ouml;nnen, ob
+            Nutzer, die sich f&uuml;r Affiliate-Links und/oder die bei uns
+            verf&uuml;gbaren Angebote interessieren, die Angebote
+            anschlie&szlig;end auf die Veranlassung der Affiliate-Links oder
+            unserer Onlineplattform, wahrnehmen. Hierzu werden die
+            Affiliate-Links und unsere Angebote um bestimmte Werte erg&auml;nzt,
+            die ein Bestandteil des Links oder anderweitig, z.B. in einem
+            Cookie, gesetzt werden k&ouml;nnen. Zu den Werten geh&ouml;ren
+            insbesondere die Ausgangswebseite (Referrer), Zeitpunkt, eine
+            Online-Kennung der Betreiber der Webseite, auf der sich der
+            Affiliate-Link befand, eine Online-Kennung des jeweiligen Angebotes,
+            eine Online-Kennung des Nutzers, als auch Tracking-spezifische Werte
+            wie z.B. Werbemittel-ID, Partner-ID und Kategorisierungen.<br /><br />Bei
+            der von uns verwendeten Online-Kennungen der Nutzer, handelt es sich
+            um pseudonyme Werte. D.h. die Online-Kennungen enthalten selbst
+            keine personenbezogenen Daten wie Namen oder E-Mailadressen. Sie
+            helfen uns nur zu bestimmen ob derselbe Nutzer, der auf einen
+            Affiliate-Link geklickt oder sich &uuml;ber unser Onlineangebot
+            f&uuml;r ein Angebot interessiert hat, das Angebot wahrgenommen,
+            d.h. z.B. einen Vertrag mit dem Anbieter abgeschlossen hat. Die
+            Online-Kennung ist jedoch insoweit personenbezogen, als dem
+            Partnerunternehmen und auch uns, die Online-Kennung zusammen mit
+            anderen Nutzerdaten vorliegen. Nur so kann das Partnerunternehmen
+            uns mitteilen, ob derjenige Nutzer das Angebot wahrgenommen hat und
+            wir z.B. den Bonus auszahlen k&ouml;nnen.
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-socialmedia"></a>Onlinepr&auml;senzen in sozialen
+            Medien
+          </h3>
+          <p>
+            Wir unterhalten Onlinepr&auml;senzen innerhalb sozialer Netzwerke
+            und Plattformen, um mit den dort aktiven Kunden, Interessenten und
+            Nutzern kommunizieren und sie dort &uuml;ber unsere Leistungen
+            informieren zu k&ouml;nnen. Beim Aufruf der jeweiligen Netzwerke und
+            Plattformen gelten die Gesch&auml;ftsbedingungen und die
+            Datenverarbeitungsrichtlinien deren jeweiligen Betreiber.<br /><br />Soweit
+            nicht anders im Rahmen unserer Datenschutzerkl&auml;rung angegeben,
+            verarbeiten wir die Daten der Nutzer sofern diese mit uns innerhalb
+            der sozialen Netzwerke und Plattformen kommunizieren, z.B.
+            Beitr&auml;ge auf unseren Onlinepr&auml;senzen verfassen oder uns
+            Nachrichten zusenden.
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-thirdparty-einleitung"></a>Einbindung von Diensten und
+            Inhalten Dritter
+          </h3>
+          <p>
+            Wir setzen innerhalb unseres Onlineangebotes auf Grundlage unserer
+            berechtigten Interessen (d.h. Interesse an der Analyse, Optimierung
+            und wirtschaftlichem Betrieb unseres Onlineangebotes im Sinne des
+            Art. 6 Abs. 1 lit. f. DSGVO) Inhalts- oder Serviceangebote von
+            Drittanbietern ein, um deren Inhalte und Services, wie z.B. Videos
+            oder Schriftarten einzubinden (nachfolgend einheitlich bezeichnet
+            als &ldquo;Inhalte&rdquo;).<br /><br />Dies setzt immer voraus, dass
+            die Drittanbieter dieser Inhalte, die IP-Adresse der Nutzer
+            wahrnehmen, da sie ohne die IP-Adresse die Inhalte nicht an deren
+            Browser senden k&ouml;nnten. Die IP-Adresse ist damit f&uuml;r die
+            Darstellung dieser Inhalte erforderlich. Wir bem&uuml;hen uns nur
+            solche Inhalte zu verwenden, deren jeweilige Anbieter die IP-Adresse
+            lediglich zur Auslieferung der Inhalte verwenden. Drittanbieter
+            k&ouml;nnen ferner so genannte Pixel-Tags (unsichtbare Grafiken,
+            auch als &quot;Web Beacons&quot; bezeichnet) f&uuml;r statistische
+            oder Marketingzwecke verwenden. Durch die &quot;Pixel-Tags&quot;
+            k&ouml;nnen Informationen, wie der Besucherverkehr auf den Seiten
+            dieser Website ausgewertet werden. Die pseudonymen Informationen
+            k&ouml;nnen ferner in Cookies auf dem Ger&auml;t der Nutzer
+            gespeichert werden und unter anderem technische Informationen zum
+            Browser und Betriebssystem, verweisende Webseiten, Besuchszeit sowie
+            weitere Angaben zur Nutzung unseres Onlineangebotes enthalten, als
+            auch mit solchen Informationen aus anderen Quellen verbunden werden.
+          </p>
+          <br />
+          <h3><a name="dsg-thirdparty-openstreetmap"></a>OpenStreetMap</h3>
+          <p>
+            Wir binden die Landkarten des Dienstes &quot;OpenStreetMap&quot; ein
+            (<a href="https://www.openstreetmap.de/" target="_blank"
+              >https://www.openstreetmap.de</a
+            >), die auf Grundlage der Open Data Commons Open Database Lizenz
+            (ODbL) durch die OpenStreetMap Foundation (OSMF) angeboten werden.
+            Datenschutzerkl&auml;rung:
+            <a
+              href="https://wiki.openstreetmap.org/wiki/Privacy_Policy"
+              target="_blank"
+              >https://wiki.openstreetmap.org/wiki/Privacy_Policy</a
+            >.<br /><br />Nach unserer Kenntnis werden die Daten der Nutzer
+            durch OpenStreetMap ausschlie&szlig;lich zu Zwecken der Darstellung
+            der Kartenfunktionen und Zwischenspeicherung der gew&auml;hlten
+            Einstellungen verwendet. Zu diesen Daten k&ouml;nnen insbesondere
+            IP-Adressen und Standortdaten der Nutzer geh&ouml;ren, die jedoch
+            nicht ohne deren Einwilligung (im Regelfall im Rahmen der
+            Einstellungen ihrer Mobilger&auml;te vollzogen), erhoben werden.<br /><br />Die
+            Daten k&ouml;nnen in den USA verarbeitet werden. Weitere
+            Informationen k&ouml;nnen Sie der Datenschutzerkl&auml;rung von
+            OpenStreetMap entnehmen:
+            <a
+              href="https://wiki.openstreetmap.org/wiki/Privacy_Policy"
+              target="_blank"
+              >https://wiki.openstreetmap.org/wiki/Privacy_Policy</a
+            >.
+          </p>
+          <br />
+          <h3>
+            <a name="dsg-facebook-plugin"></a>Verwendung von Facebook Social
+            Plugins
+          </h3>
+          <p>
+            Wir nutzen auf Grundlage unserer berechtigten Interessen (d.h.
+            Interesse an der Analyse, Optimierung und wirtschaftlichem Betrieb
+            unseres Onlineangebotes im Sinne des Art. 6 Abs. 1 lit. f. DSGVO)
+            Social Plugins (&quot;Plugins&quot;) des sozialen Netzwerkes
+            facebook.com, welches von der Facebook Ireland Ltd., 4 Grand Canal
+            Square, Grand Canal Harbour, Dublin 2, Irland betrieben wird
+            (&quot;Facebook&quot;). Die Plugins k&ouml;nnen Interaktionselemente
+            oder Inhalte (z.B. Videos, Grafiken oder Textbeitr&auml;ge)
+            darstellen und sind an einem der Facebook Logos erkennbar
+            (wei&szlig;es &bdquo;f&ldquo; auf blauer Kachel, den Begriffen
+            &quot;Like&quot;, &quot;Gef&auml;llt mir&quot; oder einem
+            &bdquo;Daumen hoch&ldquo;-Zeichen) oder sind mit dem Zusatz
+            &quot;Facebook Social Plugin&quot; gekennzeichnet. Die Liste und das
+            Aussehen der Facebook Social Plugins kann hier eingesehen werden:
+            <a
+              href="https://developers.facebook.com/docs/plugins/"
+              target="_blank"
+              >https://developers.facebook.com/docs/plugins/</a
+            >.<br /><br />Facebook ist unter dem Privacy-Shield-Abkommen
+            zertifiziert und bietet hierdurch eine Garantie, das
+            europ&auml;ische Datenschutzrecht einzuhalten (<a
+              href="https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&status=Active"
+              target="_blank"
+              >https://www.privacyshield.gov/participant?id=a2zt0000000GnywAAC&amp;status=Active</a
+            >).<br /><br />Wenn ein Nutzer eine Funktion dieses Onlineangebotes
+            aufruft, die ein solches Plugin enth&auml;lt, baut sein Ger&auml;t
+            eine direkte Verbindung mit den Servern von Facebook auf. Der Inhalt
+            des Plugins wird von Facebook direkt an das Ger&auml;t des Nutzers
+            &uuml;bermittelt und von diesem in das Onlineangebot eingebunden.
+            Dabei k&ouml;nnen aus den verarbeiteten Daten Nutzungsprofile der
+            Nutzer erstellt werden. Wir haben daher keinen Einfluss auf den
+            Umfang der Daten, die Facebook mit Hilfe dieses Plugins erhebt und
+            informiert die Nutzer daher entsprechend unserem Kenntnisstand.<br /><br />Durch
+            die Einbindung der Plugins erh&auml;lt Facebook die Information,
+            dass ein Nutzer die entsprechende Seite des Onlineangebotes
+            aufgerufen hat. Ist der Nutzer bei Facebook eingeloggt, kann
+            Facebook den Besuch seinem Facebook-Konto zuordnen. Wenn Nutzer mit
+            den Plugins interagieren, zum Beispiel den Like Button
+            bet&auml;tigen oder einen Kommentar abgeben, wird die entsprechende
+            Information von Ihrem Ger&auml;t direkt an Facebook &uuml;bermittelt
+            und dort gespeichert. Falls ein Nutzer kein Mitglied von Facebook
+            ist, besteht trotzdem die M&ouml;glichkeit, dass Facebook seine
+            IP-Adresse in Erfahrung bringt und speichert. Laut Facebook wird in
+            Deutschland nur eine anonymisierte IP-Adresse gespeichert.<br /><br />Zweck
+            und Umfang der Datenerhebung und die weitere Verarbeitung und
+            Nutzung der Daten durch Facebook sowie die diesbez&uuml;glichen
+            Rechte und Einstellungsm&ouml;glichkeiten zum Schutz der
+            Privatsph&auml;re der Nutzer, k&ouml;nnen diese den
+            Datenschutzhinweisen von Facebook entnehmen:
+            <a href="https://www.facebook.com/about/privacy/" target="_blank"
+              >https://www.facebook.com/about/privacy/</a
+            >.<br /><br />Wenn ein Nutzer Facebookmitglied ist und nicht
+            m&ouml;chte, dass Facebook &uuml;ber dieses Onlineangebot Daten
+            &uuml;ber ihn sammelt und mit seinen bei Facebook gespeicherten
+            Mitgliedsdaten verkn&uuml;pft, muss er sich vor der Nutzung unseres
+            Onlineangebotes bei Facebook ausloggen und seine Cookies
+            l&ouml;schen. Weitere Einstellungen und Widerspr&uuml;che zur
+            Nutzung von Daten f&uuml;r Werbezwecke, sind innerhalb der
+            Facebook-Profileinstellungen m&ouml;glich:
+            <a href="https://www.facebook.com/settings?tab=ads" target="_blank"
+              >https://www.facebook.com/settings?tab=ads</a
+            >
+            oder &uuml;ber die US-amerikanische Seite
+            <a href="http://www.aboutads.info/choices/" target="_blank"
+              >http://www.aboutads.info/choices/</a
+            >
+            oder die EU-Seite
+            <a href="http://www.youronlinechoices.com/" target="_blank"
+              >http://www.youronlinechoices.com/</a
+            >. Die Einstellungen erfolgen plattformunabh&auml;ngig, d.h. sie
+            werden f&uuml;r alle Ger&auml;te, wie Desktopcomputer oder mobile
+            Ger&auml;te &uuml;bernommen.
+          </p>
+          <p>
+            <a href="https://datenschutz-generator.de/" target="_blank"
+              >Erstellt mit Datenschutz-Generator.de von RA Dr. Thomas
+              Schwenke</a
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col">
+            <h4>methodos</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aktuelles.html">Aktuelles</a></li>
+              <li><a href="buecher.html">Bücher</a></li>
+              <li><a href="impressum.html">Impressum</a></li>
+              <li>
+                <a href="datenschutzerklaerung.html">Datenschutzerklärung</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Über uns</h4>
+            <ul>
+              <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+              <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+              <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+              <li><a href="ueber_uns.html#/verein">Verein</a></li>
+              <li><a href="ueber_uns.html#/presse">Presse</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Mitglieder*innen</h4>
+            <ul>
+              <li>
+                <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+              </li>
+              <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+              <li><a href="mitglieder.html#/ehemalige">Ehemalige</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Unterstützen</h4>
+            <ul>
+              <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+              <li>
+                <a href="unterstuetzen.html#/foerdermitglieder*innen"
+                  >Fördermitglieder*innen</a
+                >
+              </li>
+              <li><a href="unterstuetzen.html#/sponsoren">Sponsoren</a></li>
+            </ul>
+            <div class="social-links">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope"></span
+              ></a>
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="copyright-text">
+          <p>
+            Copyright <i class="fa fa-copyright" aria-hidden="true"></i>
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+            Alle Rechte vorbehalten | Diese Webseite wurde erstellt von
+            <a href="http://janoschkoehler.de" target="_blank"
+              >Janosch Köhler</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/index.js"></script>
+    <script src="js/smoothscrolling.js"></script>
+  </body>
+</html>

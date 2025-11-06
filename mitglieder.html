@@ -1,0 +1,2425 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+      crossorigin="anonymous"
+    />
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-min.js"></script>
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-ease-functions-min.js"></script>
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.min.js"
+      integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
+      crossorigin="anonymous"
+    ></script>
+    <link rel="icon" href="icon/flavicon.ico" />
+    <title>methodos e.V.</title>
+  </head>
+  <body onload="init()">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/logo/methodos-logo_sw.png" alt="" />
+      </a>
+      <div class="bar">
+        <label for="btn" class="icon">
+          <span class="fa fa-bars"></span>
+        </label>
+      </div>
+      <input type="checkbox" id="btn" />
+      <ul class="menubar">
+        <li><a href="index.html" class="link">Home</a></li>
+        <li><a href="aktuelles.html" class="link">Aktuelles</a></li>
+        <li>
+          <label for="btn-1" class="show"
+            ><span><a href="ueber_uns.html">Über uns</a></span
+            ><span class="fa fa-plus ico1"></span
+          ></label>
+          <a href="ueber_uns.html">Über uns</a>
+          <input type="checkbox" id="btn-1" class="btn-1" />
+          <ul>
+            <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+            <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+            <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+            <li><a href="ueber_uns.html#/verein">Verein</a></li>
+            <li class="cornerA"><a href="ueber_uns.html#/presse">Presse</a></li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-2" class="show"
+            ><span><a href="mitglieder.html">Mitglieder*innen</a></span
+            ><span class="fa fa-plus ico2"></span
+          ></label>
+          <a href="mitglieder.html">Mitglieder*innen</a>
+          <input type="checkbox" id="btn-2" class="btn-2" />
+          <ul>
+            <li>
+              <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+            </li>
+            <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+            <li class="cornerA">
+              <a href="mitglieder.html#/ehemalige">Ehemalige</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-3" class="show"
+            ><span><a href="unterstuetzen.html">Unterstützen</a></span
+            ><span class="fa fa-plus ico3"></span
+          ></label>
+          <a href="unterstuetzen.html">Unterstützen</a>
+          <input type="checkbox" id="btn-3" class="btn-3" />
+          <ul>
+            <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+            <li>
+              <a href="unterstuetzen.html#/foerdermitglieder*innen"
+                >Fördermitglieder*innen</a
+              >
+            </li>
+            <li class="cornerA">
+              <a href="unterstuetzen.html#/sponsoren">Sponsoren</a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="buecher.html" class="link">Bücher</a></li>
+        <li class="mobile">
+          <a href="mailto:methodos.ev@gmail.com"
+            ><span class="fa fa-envelope-o"></span
+          ></a>
+          <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+            ><span class="fa fa-instagram"></span
+          ></a>
+        </li>
+        <li>
+          <a class="desktop" href="#"><span class="fa fa-link"></span></a>
+          <ul>
+            <li class="iconlist">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope-o"></span
+              ></a>
+            </li>
+            <li class="iconlist cornerA">
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <!-- <div class="parallax-img">
+        <img id="i" class="parallax-img" src="images/startseite.jpg" alt="" />
+      </div> -->
+      <div class="text-wrapper">
+        <h1 class="headline">Mitglieder*innen</h1>
+      </div>
+      <a class="scroll-down" href="#/mitglieder*innen"><span></span></a>
+    </section>
+    <section id="/mitglieder*innen" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Mitglieder*innen</h1>
+          <div class="box-line"></div>
+          <div class="team-container">
+            <ul class="team-list">
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m1">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Jona-Marx.png" alt="" />
+                  </div>
+                  <span class="name">Jona Marx</span>
+                </a>
+                <div class="popup_wrap" id="person-m1">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Jona-Marx.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Jona Marx</h2>
+                    <p>
+                      Ich bin bei methodos, weil ich auf dem staatlichen Gymnasium das Gefühl hatte, Zeit
+                      absitzen zu müssen, aber hier bei methodos teile ich mir meine Arbeit selbst ein und lerne in
+                      einem Tempo, dass mit passt. Ich habe zwar mehr Eigenverantwortung, jedoch auch deutlich
+                      mehr Freiheiten und Möglichkeiten meine Zeit einzuteilen und zu nutzen. Auch das Lernen
+                      selbst fühlt sich hier zielstrebiger an, da ich nicht nur auf die nächste Arbeit lerne, sondern
+                      direkt auf das Abitur. Noch hinzu kommt die Gemeinschaft von Menschen, die alle ein
+                      gemeinsames Ziel teilen und sich gegenseitig dabei unterstützen jenes zu erreichen.
+                      Eigenverantwortung und Selbstständigkeit sind mir wichtig und damit bin ich bei methodos
+                      genau richtig.
+                    </p>     
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m2">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Timm-Rickel.png" alt="" />
+                  </div>
+                  <span class="name">Timm Rickel</span>
+                </a>
+                <div class="popup_wrap" id="person-m2">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Timm-Rickel.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Timm Rickel</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m3">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Iara-Juebermann.png" alt="" />
+                  </div>
+                  <span class="name">Iara Jübermann</span>
+                </a>
+                <div class="popup_wrap" id="person-m3">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Iara-Juebermann.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Iara Jübermann Miguel</h2>
+                    <p>
+                        Ich bin bei methodos, weil ich hier Verantwortung für andere und mich selbst übernehmen
+                        kann. Wir haben wundervolle Lehrer*innen, welche wir selbst gezielt für unsere Unterrichte
+                        ausgewählt haben. Schule wird hier nicht zum alleinigen Zwang, sondern ein Raum zum
+                        Lernen und Erfahrungen sammeln oder auch einfach mal zum entspannt Unterhalten, weil
+                        niemand gerade Lust auf Mathe hat. Ich lerne hier für mich und nicht für andere. Ich lerne,
+                        weil ich es kann und nicht, weil ich es muss. Außerdem sind wir ein tolles Team, in welchem
+                        man sich wohl, frei und unterstützt fühlt.
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m4">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Naomi-Berg.png" alt="" />
+                  </div>
+                  <span class="name">Naomi Berg</span>
+                </a>
+                <div class="popup_wrap" id="person-m4">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Naomi-Berg.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Naomi Berg</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m5">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Jaro-Emde.png" alt="" />
+                  </div>
+                  <span class="name">Jaro Emde</span>
+                </a>
+                <div class="popup_wrap" id="person-m5">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Jaro-Emde.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Jaro Emde</h2>
+                    <p>
+                        Nachdem ich meinem Abschluss an der freien demokratischen Schule Kapriole gemacht
+                        hatte wollte ich meinen weg des freien Lernens weiterführen und bin deshalb Mitglied bei
+                        Methodos geworden. Methodos bietet mir die Möglichkeit mein Abitur in meinem Tempo und
+                        mit intrinsischer Motivation zu machen. Da es nicht um Leistung und Vergleich geht sondern
+                        um das Lernen und den Inhalt selber, ist das Lernen deutlich nachhaltiger und macht
+                        außerdem oft noch Spaß. Auch der Umgang mit den Lehrer*innen war für mich ein
+                        ausschlaggebender Punkt, da für mich beim Lernen das vermitteln des Inhalts auf
+                        Augenhöhe und nicht “von oben herab” eine wertvolle Atmosphäre schafft
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m6">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Nina-Imgraben.png" alt="" />
+                  </div>
+                  <span class="name">Nina Imgraben</span>
+                </a>
+                <div class="popup_wrap" id="person-m6">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Nina-Imgraben.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Nina Imgraben</h2>
+                    <p>
+                        Ich bin bei methodos, weil es mir gefällt eigenverantwortlich für mein Abitur zu lernen. Vor
+                        Methodos habe ich mich nie zuhause hingesetzt um zu lernen. Ich habe viel mehr das
+                        Gefühl, dass ich es wirklich für mich selbst tue und nicht weil es irgendjemand von mir
+                        erwartet.
+                        Die Lernatmosphäre innerhalb der Gruppe funktioniert auch viel besser als in einer normalen
+                        Klasse. Wir sind alle hier, weil wir wirklich etwas lernen wollen und das merkt man auch an
+                        der Qualität des Unterrichts.
+                        Außerdem ist Methodos eine tolle Alternative, wenn man z.B altersbedingt nicht mehr ins
+                        Regelschulsystem passt.
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m7">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Liliana-Etemad.png" alt="" />
+                  </div>
+                  <span class="name">Liliana Etemad</span>
+                </a>
+                <div class="popup_wrap" id="person-m7">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Liliana-Etemad.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Liliana Etemad</h2>
+                    <p>
+                        Ich bin bei methodos, da wir hier alle selbst für unser Abitur verantwortlich sind. Niemand
+                        muss zum Unterricht erscheinen, sondern es kommt jede*r, weil er*sie das möchte. Somit
+                        entscheide ich zum Beispiel jeden Morgen erneut für mich selbst zu kommen und habe
+                        dadurch meistens eine größere Motivation die Dinge zu lernen.
+                        Ich bin auch bei methodos, da ich den basisdemokratischen Austausch- und
+                        Entscheidungsprozess für wichtig und richtig halte. So kann jede*r seine Ideen einfließen
+                        lassen. Außerdem begegnen wir uns alle auf Augenhöhe. Ob Lehrer*innen oder
+                        Schüler*innen, wir sind alle auf einer Stufe zusammen und unterstützen uns gegenseitig.
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m8">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Katharina-Krainick.png" alt="" />
+                  </div>
+                  <span class="name">Katharina Krainick</span>
+                </a>
+                <div class="popup_wrap" id="person-m8">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Katharina-Krainick.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Katharina Krainick</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m9">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Sophia-Mueller.png" alt="" />
+                  </div>
+                  <span class="name">Sophia Müller</span>
+                </a>
+                <div class="popup_wrap" id="person-m9">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Sophia-Mueller.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Sophia Müller</h2>
+                    <p>
+                        Unsere Lehrer*innen unterstützen uns bei der Vorbereitung für das Abitur, dennoch liegt viel
+                        Verantwortung bei uns selbst. Durch die große Selbstverantwortung können wir uns auf
+                        unsere Stärken und Schwächen konzentrieren und müssen nicht alle kollektiv gleichzeitig
+                        das selber lernen.
+                        Durch die gemeinsame Organisation versteht wir uns untereinander gut. Bei methodos
+                        bereiten wir uns nicht nur auf das Abitur vor, sonder lernen auch viele wichtige Fähigkeiten
+                        für unser Leben (wie zum Beispiel das Umgehen mit Finanzen).
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m10">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Paul-Schiwek.png" alt="" />
+                  </div>
+                  <span class="name">Paul Schiwek</span>
+                </a>
+                <div class="popup_wrap" id="person-m10">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Paul-Schiwek.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Paul Schiwek</h2>
+                    <p>
+                        Was mir besonders an methodos gefällt ist die Eigenverantwortung. Dass ich selbst
+                        entscheiden kann, was ich mache und was nicht. So lernt man Verantwortung für das eigene
+                        Handeln zu übernehmen. Ein weiterer Grund ist ist unser ungezwungenes, unhierarchisch
+                        Verhältnis zu unseren Lehrer*innen mit denen wir zusammenarbeiten.
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m11">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Gabriel-Sprich.png" alt="" />
+                  </div>
+                  <span class="name">Gabriel Sprich</span>
+                </a>
+                <div class="popup_wrap" id="person-m11">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Gabriel-Sprich.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Gabriel Sprich</h2>
+                    <p>
+                        Ich bin Gabriel, 19 und seit Februar 2022 bei methodos. Ich habe vor, 2023 mein Abitur zu
+                        machen.
+                        Schule war von Anfang an nur Zweck für mich, um irgendwann mal Geschichte oder
+                        Philosophie studieren zu können. Ich habe es gehasst, aber nicht wegen den Mitschülern, mit
+                        denen kam ich klar, sondern wegen der Lehrer. Ich habe auch zwischendurch gewechselt und
+                        habe meinem Empfinden nach einen Recht guten Überblick bekommen von dem, was es in
+                        Deutschland so an Schulen und Lehrkräften gibt. ;)
+                        Und auch wenn es immer wieder Ausnahmen gab, war es meistens immer das gleiche
+                        Problem.
+                        Ich konnte nie verstehen, warum ich so lernen sollte, wie das meine Lehrer von mir wollten,
+                        obwohl ich es auf meine Weise viel besser hingekriegt habe und wurde dann, weil ich es
+                        meistens trotzdem anders gemacht habe, sogar dafür bestraft.
+                        Dann mit 16 habe ich erst realisiert, was das für mich bedeuten würde, studieren:
+                        In einem riesigen Raum sitzen mit ganz vielen anderen jungen Menschen und das für ganz
+                        lange Zeit.
+                        Also wieder das gleiche.
+                        Und am Ende würde dabei nichts herauskommen, was der Welt jetzt irgendwie weiter helfen
+                        würde.
+                        Und da wurde mir klar, dass ich erst etwas finden möchte, was ich will und von dessen
+                        Nutzen ich auch überzeugt bin und dann, wenn es dafür sein muss, dann mache ich Abi. Also
+                        habe ich die Schule abgebrochen, um herauszufinden, was ich später mal machen möchte.
+                        Da bin ich mir jetzt sehr sicher und deshalb bin ich bei Methodos, weil ich das Abitur dafür
+                        brauche und mich hier so frei wie sonst nirgends darauf vorbereiten kann.
+                        Bei methodischen Fragen des Lernens musst du dich bei niemandem rechtfertigen. Mit
+                        organisieren zu müssen ist zwar zusätzliche Arbeit, aber gibt dir die Möglichkeit, es so zu
+                        machen, wie du es willst.
+                        Normalerweise ist der Satz „Du lernst hier nicht für mich, sondern für dich und dein Leben“,
+                        totaler Quatsch, weil du in aller Regel so lernst, wie es der Mensch, der an der Tafel steht für
+                        richtig hält.
+                        Bei Methodos ist das anders. Hier ist man, weil man es will und man macht nur das, was sein
+                        muss, für das, was man will. :)
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m12">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Rosalie-Herre.png" alt="" />
+                  </div>
+                  <span class="name">Rosalie Herre</span>
+                </a>
+                <div class="popup_wrap" id="person-m12">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Rosalie-Herre.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Rosalie Herre</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m13">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Helen-Frey.png" alt="" />
+                  </div>
+                  <span class="name">Helen Frey</span>
+                </a>
+                <div class="popup_wrap" id="person-m13">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Helen-Frey.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Helen Frey</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m14">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Anna-Penner.png" alt="" />
+                  </div>
+                  <span class="name">Anna Penner</span>
+                </a>
+                <div class="popup_wrap" id="person-m14">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Anna-Penner.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Anna Penner</h2>
+                    <p>
+                        Bevor ich zu Abinom kam habe ich an einem BK eine Ausbildung zur Grafikdesignerin und
+                        gleichzeitig meine Fachhochschulreife gemacht. Leider bleiben mir mit der FH die Türen zu
+                        vielen Hochschulen geschlossen, weshalb ich mein Abi nachholen wollte. Da ich nach 13
+                        Jahren genug vom Regelschulsystem hatte, hat mir eine Bekannte diese Alternative
+                        empfohlen, worauf ich mich entschloss den autonomen Weg zu gehen.
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m15">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Amelie-Albrecht.png" alt="" />
+                  </div>
+                  <span class="name">Amelie Albrecht</span>
+                </a>
+                <div class="popup_wrap" id="person-m15">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Amelie-Albrecht.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Amelie Albrecht</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m16">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Leander-Eilts.png" alt="" />
+                  </div>
+                  <span class="name">Leander Eilts</span>
+                </a>
+                <div class="popup_wrap" id="person-m16">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Leander-Eilts.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Leander Eilts</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m17">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Tariel-Leiss.png" alt="" />
+                  </div>
+                  <span class="name">Tariel Leiss</span>
+                </a>
+                <div class="popup_wrap" id="person-m17">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Tariel-Leiss.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Tariel Leiss</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m18">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Mirella-Delic.png" alt="" />
+                  </div>
+                  <span class="name">Mirella Delić</span>
+                </a>
+                <div class="popup_wrap" id="person-m18">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Mirella-Delic.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Mirella Delić</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m19">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Jurij-Gugenhan.png" alt="" />
+                  </div>
+                  <span class="name">Jurij Gugenhan</span>
+                </a>
+                <div class="popup_wrap" id="person-m19">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Jurij-Gugenhan.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Jurij Gugenhan</h2>
+                    <p>
+                        Ich bin Jurij Gugenhan und ich bin bei methodos, weil ich selbstbestimmtes Lernen und ein
+                        hohes Maß an Autonomie schätze. Ein Miteinander auf Augenhöhe mit den Lehrkräften,
+                        sowie die Überzeugung, dass eine Motivation, welche auf Freiwilligkeit beruht, für mich die
+                        richtige ist, das habe ich während meiner mittleren Reife an der freien und Demokratischen
+                        Kapriole zu schätzen gelernt. Den Aspekt der Demokratie innerhalb von Methodos schätze
+                        ich besonders, weil dieser einen regen Austausch und eine Lösung, welche für alle die beste
+                        ist, voraussetzt. Außerdem gibt sie einem die Möglichkeit den Verein mitzugestalten. Das
+                        alles macht methodos für mich zu einer guten Alternative zum herkömmlichen Schulsystem.
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m20">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Joana-Boden.png" alt="" />
+                  </div>
+                  <span class="name">Joana Boden</span>
+                </a>
+                <div class="popup_wrap" id="person-m20">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Joana-Boden.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Joana Boden</h2>
+                    <p>
+                        Im Gegensatz zu anderen Schulformen ist methodos eine Gruppe in der man auf einer
+                        Augenhöhe mit der Lehrkraft zusammen den Stoff für das Abitur durcharbeitet. Das freie
+                        Lernen bringt viel Selbstverantwortung und Freiheit mit sich. Mir gefällt es sehr, dass man
+                        sich an den vorgegebenen Lehrplan selbst herantasten kann. Der perfekte Raum um sich auf
+                        sein Abitur aus eigener Motivation vorzubereiten
+                    </p>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m21">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Dylan-Schaenzlin.png" alt="" />
+                  </div>
+                  <span class="name">Dylan Schnänzlin</span>
+                </a>
+                <div class="popup_wrap" id="person-m21">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Dylan-Schaenzlin.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Dylan Schnänzlin</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m22">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Chanel.png" alt="" />
+                  </div>
+                  <span class="name">Chanel</span>
+                </a>
+                <div class="popup_wrap" id="person-m22">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Chanel.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Chanel</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+              <li class="team-member">
+                <a class="image-wrapper" href="/mitglieder*innen" data-tab="person-m23">
+                  <div class="team-image">
+                    <img src="images/personen/mitglieder/Oskar.png" alt="" />
+                  </div>
+                  <span class="name">Oskar</span>
+                </a>
+                <div class="popup_wrap" id="person-m23">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                  <div class="close_btn"></div>
+                  <div class="left_image">
+                    <img src="images/personen/mitglieder/Oskar.png" alt="" />
+                  </div>
+                  <div class="right_content">
+                    <h2>Oskar</h2>
+                  </div>
+                </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="/lehrer*innen" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Lehrer*innen</h1>
+          <div class="box-line"></div>
+          <div class="team-container">
+            <ul class="team-list">
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l1"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Nina.png" alt="" />
+                  </div>
+                  <span class="name">Nina Hanefeld</span>
+                </a>
+                <div class="popup_wrap" id="person-l1">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Nina.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Nina Hanefeld</h2>
+                      <p>
+                        Als ich 2015 mitten im Referendariat mit den Fächern
+                        Deutsch, Geschichte und Ethik steckte, hatten wir eine
+                        Sonderveranstaltung zu verschiedenen Schulformen. Neben
+                        kreativen, offenen und neuen (und auch nicht so neuen)
+                        Konzepten stellte sich auch Methodos vor. Ich fühlte
+                        mich sehr angesprochen – und vergaß die Gruppe prompt
+                        wieder.
+                        <br />
+                        <br />
+                        2017 hatte ich endlich mein zweites Staatsexamen in der
+                        Tasche und fühlte doch keinerlei Berufung, meiner
+                        Leidenschaft für das Vermitteln von Wissen in einer
+                        klassischen Schule nachzugehen. Und dann stolperte ich
+                        bei Fudder über einen Artikel von Abinom. Die hatten
+                        sich gegründet, als Methodos in einem Jahr nicht alle
+                        Bewerber*innen aufnehmen konnte. Und so beschloss ich,
+                        mich zu bewerben, obwohl ich mir wenig Hoffnung machte –
+                        und tatsächlich wurden gerade keine Lehrer*innen
+                        gesucht.
+                        <br />
+                        <br />
+                        Nach dem sympathischen Kennenlerngespräch verblieben wir
+                        deswegen erstmal so, dass wir ein Prüfungstraining
+                        andenken würden, wenn es aufs Abi zuging. Am Ende sollte
+                        es aber ganz anders kommen. Eine Woche vor
+                        Schuljahresbeginn fragte die Gruppe spontan an, ob ich
+                        auch Englisch unterrichten würde – das war nicht eines
+                        meiner drei Fächer, aber dank britischer Mutter und viel
+                        Nachhilfeerfahrung traute ich mir das zu. Der Rest hat
+                        sich dann nach und nach ergeben. Als die Deutschlehrerin
+                        aufhörte, suchte und fand ich eine neue Lehrerin für
+                        Englisch und übernahm den Deutschunterricht. Ein Jahr
+                        später hörte der ursprüngliche Geschichtslehrer auf –
+                        weshalb ich auch dieses Fach übernahm.
+                        <br />
+                        <br />
+                        Nach einiger Zeit begann Abinom mit Methodos den
+                        Unterricht zusammenzulegen, weshalb ich nun beide
+                        Gruppen in den Fächern Deutsch und Geschichte
+                        unterrichte und mit diesem Jahr 2022 den fünften
+                        Jahrgang auf dem Weg zum Abitur begleite.
+                        <br />
+                        <br />
+                        Was ich am meisten am Unterricht genieße, ist, dass für
+                        mich als Lehrerin vieles (wenn nicht alles) wegfällt,
+                        was ich in der Schule als energieraubend und unnötig
+                        empfunden habe: Die endlosen Konferenzen, die
+                        Organisation, nie enden wollende Korrekturen,
+                        Elterngespräche, überfüllte Klassen mit Menschen, die
+                        eigentlich nicht da sein wollen…
+                        <br />
+                        <br />
+                        Stattdessen kann ich mich ganz auf das konzentrieren,
+                        worum es eigentlich gehen sollte: Wissen vermitteln –
+                        und zwar genau das, was fürs Abitur relevant ist.
+                        Manchmal ist das ein bisschen traurig, weil das
+                        bedeutet, dass es nie andere Lektüren gibt, als die, die
+                        eben vorgegeben sind. Aber meistens ist es einfach
+                        wunderbar und die Freiheit, mich im Unterricht mit
+                        verschiedenen Ideen und Ausrichtungen ausprobieren zu
+                        können, empfinde ich als sehr wertvoll.
+                        <br />
+                        <br />
+                        Neben meiner Arbeit bei der Abigruppe arbeite ich
+                        außerdem als Schriftstellerin und Beraterin zu den
+                        Themen Verhütung, Menstruation und Frauengesundheit.
+                        <br />
+                        <br />
+                        Mehr zu meinem ersten Buch "Lin und das Geheimnis des
+                        Zyklus" kann
+                        <span
+                          ><a
+                            href="https://kulmine.de/allerlei/lin-und-das-geheimnis-des-zyklus.html?c=12"
+                            target="_blank"
+                            >hier</a
+                          ></span
+                        >
+                        entdeckt werden
+                        <br />
+                        <br />
+                        Mehr zu meiner Arbeit als Beraterin findet sich auf
+                        meiner (entstehenden) Webseite:
+                        <span
+                          ><a
+                            href="https://natuerlich-informiert.de/"
+                            target="_blank"
+                            >https://natuerlich-informiert.de/</a
+                          ></span
+                        >
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l2"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Franz.png" alt="" />
+                  </div>
+                  <span class="name">Franz Mürb</span>
+                </a>
+                <div class="popup_wrap" id="person-l2">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Franz.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Franz Mürb</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l3"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Hans-Peter.png" alt="" />
+                  </div>
+                  <span class="name">Hans Peter Waldrich</span>
+                </a>
+                <div class="popup_wrap" id="person-l3">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Hans-Peter.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Hans Peter Waldrich</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l4"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Anna.png" alt="" />
+                  </div>
+                  <span class="name">Anna Sator</span>
+                </a>
+                <div class="popup_wrap" id="person-l4">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Anna.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Anna Sator</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l5"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Hans-Georg.png" alt="" />
+                  </div>
+                  <span class="name">Hans-Georg Bier</span>
+                </a>
+                <div class="popup_wrap" id="person-l5">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Hans-Georg.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Hans-Georg Bier</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l6"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Lucia.png" alt="" />
+                  </div>
+                  <span class="name">Lucía Puertas</span>
+                </a>
+                <div class="popup_wrap" id="person-l6">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Lucia.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Lucía Puertas</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l7"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Helmut.png" alt="" />
+                  </div>
+                  <span class="name">Helmut Sauter</span>
+                </a>
+                <div class="popup_wrap" id="person-l7">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Helmut.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Helmut Sauter</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l8"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Peter.png" alt="" />
+                  </div>
+                  <span class="name">Peter Bohnert</span>
+                </a>
+                <div class="popup_wrap" id="person-l8">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Peter.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Peter Bohnert</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l9"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Sophia-Zoe.png" alt="" />
+                  </div>
+                  <span class="name">Sophia-Zoe Spiegel</span>
+                </a>
+                <div class="popup_wrap" id="person-l9">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Sophia-Zoe.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Sophia-Zoe Spiegel</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l10"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Mercedes.png" alt="" />
+                  </div>
+                  <span class="name">Mercedes Figueras</span>
+                </a>
+                <div class="popup_wrap" id="person-l10">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Mercedes.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Mercedes Figueras</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l11"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Sven.png" alt="" />
+                  </div>
+                  <span class="name">Sven Linder</span>
+                </a>
+                <div class="popup_wrap" id="person-l11">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Sven.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Sven Linder</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+              <li class="team-member">
+                <a
+                  class="image-wrapper"
+                  href="/lehrer*innen"
+                  data-tab="person-l12"
+                >
+                  <div class="team-image">
+                    <img src="images/personen/lehrer/Foto_Ansgar.png" alt="" />
+                  </div>
+                  <span class="name">Ansgar Fleischer</span>
+                </a>
+                <div class="popup_wrap" id="person-l12">
+                  <div class="overlay"></div>
+                  <div class="popup_box">
+                    <div class="close_btn"></div>
+                    <div class="left_image">
+                      <img src="images/personen/lehrer/Foto_Ansgar.png" alt="" />
+                    </div>
+                    <div class="right_content">
+                      <h2>Ansgar Fleischer</h2>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <!--member-container-->
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="/ehemalige" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Ehemalige</h1>
+          <div class="box-line"></div>
+          <div class="team-container">
+            <ul class="team-list">
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e1">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Anna-Cordes.png" alt="" />
+    </div>
+    <span class="name">Anna Cordes</span>
+  </a>
+  <div class="popup_wrap" id="person-e1">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Anna-Cordes.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Anna Cordes</h2>
+      <p>
+        Ich habe mich aus verschiedenen Gründen entschieden, mich bei Methodos auf mein Abitur vorzubereiten. Zum Einen finde ich es gut, dass ich die Möglichkeit habe, neben dem Abiturlernstoff noch andere Dinge zu lernen: Da wir uns selbständig organisieren, habe ich z.B. die Möglichkeit organisatorische Fertigkeiten zu lernen, die ich auch für mein späteres Leben noch nutzen kann. Auch das Lernen von und mit den anderen SchülerInnen ist etwas, wovon ich vieles Lernen kann, z.B. Teamgeist, Zusammenarbeit… Zum Anderen ist es das Menschliche und die Herangehensweise, die mich motiviert haben zu Methodos zu gehen: Da sich alle eigenverantwortlich und freiwillig entschieden haben, sich bei Methodos auf das Abitur vorzubereiten, ist die Grundstimmung und die Herangehensweise an z.B. das Lernen, von Motivation und Freude geprägt.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e2">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Arianna-Rehder.png" alt="" />
+    </div>
+    <span class="name">Arianna Rehder</span>
+  </a>
+  <div class="popup_wrap" id="person-e2">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Arianna-Rehder.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Arianna Rehder</h2>
+      <p>
+        Ich bin bei Methodos, weil ich dort selbstbestimmt und eigenverantwortlich lernen kann. Ich war auf einer Schule, die ähnlich funktioniert und hatte positive Erfahrungen. Ich hatte oft viel Spaß am Lernen und ich denke, dass das bei Methodos auch so sein wird. Außerdem arbeite ich gerne mit anderen zusammen, man kann sich dann gegenseitig motivieren und unterstützen.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e3">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Celia-Haertl.png" alt="" />
+    </div>
+    <span class="name">Celia Härtl</span>
+  </a>
+  <div class="popup_wrap" id="person-e3">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Celia-Haertl.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Celia Härtl</h2>
+      <p>
+        Ich bin zu methodos gegangen, da ich Lust habe mit anderen Leuten zusammen zu lernen  und sich gegenseitig zu unterstützen. Außerdem ist es mir wichtig Freiheit und Spaß beim Lernen zu haben. Und ich glaube, dass mir methodos dazu eine sehr gute Möglichkeit bietet,  da wir den Schulalltag zusammen gestallten und jede/r selbstbestimmt, aus Eigenmotivation heraus lernen kann.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e4">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Chaja-Nucher.png" alt="" />
+    </div>
+    <span class="name">Chaja Nucher</span>
+  </a>
+  <div class="popup_wrap" id="person-e4">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Chaja-Nucher.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Chaja Nucher</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e5">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Chiara-Rehder.png" alt="" />
+    </div>
+    <span class="name">Chiara Rehder</span>
+  </a>
+  <div class="popup_wrap" id="person-e5">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Chiara-Rehder.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Chiara Rehder</h2>
+      <p>
+        Mir war methodos schon seit längerem bekannt, unter anderem durch meine Schwester, die ebenfalls hier ihr Abi gemacht hat. Ich hatte mich zuerst gegen methodos und für eine staatliche Schule entschieden, da sich für mich methodos nach einem beschwerlichen und anstrengenden Weg zum Abitur anhörte. Auf der staatlichen Schule wurde ich jedoch sehr unglücklich, sodass ich mich doch für methodos entschieden habe. Bis jetzt habe ich das in keinster Weise bereut. Es mag sein, dass es ein beschwerlicherer und anstrengenderer Weg zum Abitur ist, doch die super netten Schüler*innen und Lehrer*innen, die gute Stimmung, das drucklose Lernen, die tolle Unterstützung untereinander und der Spaß machen die Erschwernisse allemal wieder wett. 
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e6">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Clara-Nickel.png" alt="" />
+    </div>
+    <span class="name">Clara Nickel</span>
+  </a>
+  <div class="popup_wrap" id="person-e6">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Clara-Nickel.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Clara Nickel</h2>
+      <p>
+        Warum ausgerechnet Methodos?!
+Weil es für mich die beste Möglichkeit ist das Abitur auf meine Art und Weise zu machen! Hier ist es möglich mir das Wissen nachhaltig anzueignen, in meinem eigenen Tempo. Obendrauf bin ich in einer Gruppe mit super tollen Menschen, lerne wie man einen Verein führt und habe unterstützende, richtig nette und gute Lehrer*innen. Was will ich mehr? 
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e7">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Elisa-Schuetz.png" alt="" />
+    </div>
+    <span class="name">Elisa Schuetz</span>
+  </a>
+  <div class="popup_wrap" id="person-e7">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Elisa-Schuetz.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Elisa Schuetz</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e8">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Emiliano-Alvarado.png" alt="" />
+    </div>
+    <span class="name">Emiliano Alvarado</span>
+  </a>
+  <div class="popup_wrap" id="person-e8">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Emiliano-Alvarado.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Emiliano Alvarado</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e9">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Esha-Hammer.png" alt="" />
+    </div>
+    <span class="name">Esha Hammer</span>
+  </a>
+  <div class="popup_wrap" id="person-e9">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Esha-Hammer.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Esha Hammer</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e10">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Esther-Tilgner.png" alt="" />
+    </div>
+    <span class="name">Esther Tilgner</span>
+  </a>
+  <div class="popup_wrap" id="person-e10">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Esther-Tilgner.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Esther Tilgner</h2>
+      <p>
+        Ich gehe gerne zu methodos! Hier kann ich Schwarztee trinken, jeden Tag nette Leute treffen, diskutieren, planen, verantwortung übernehmen und superviele neue Dinge lernen, für das Abitutur aber vor allem für das Leben. -mein Leben- frei und selbstbestimmt!! 
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e11">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Finlay-Simon.png" alt="" />
+    </div>
+    <span class="name">Finlay Simon</span>
+  </a>
+  <div class="popup_wrap" id="person-e11">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Finlay-Simon.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Finlay Simon</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e12">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Fritzi-Harreck.png" alt="" />
+    </div>
+    <span class="name">Fritzi Harreck</span>
+  </a>
+  <div class="popup_wrap" id="person-e12">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Fritzi-Harreck.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Fritzi Harreck</h2>
+      <p>
+        Methodos ist ein Projekt das neue Alternativen in der Bildung gibt und gleichzeitig seit elf Jahren als Vorreiter diesen Weg “geht” (bzw. reitet) und ermöglicht. Ich freue mich, ein Teil dieser neuen Bildungsidee zu sein und mit einer Gruppe junger, interessierter, motivierter und intelligenter Menschen lernen und arbeiten zu dürfen! Was mich an dieser neuen Bildungsidee vor allem überzeugt, ist eine nachhaltige Bildung, die einen erfüllt und über das Abitur hinausgeht. Dies wird ermöglicht durch eine eigenverantwortliche Suche nach dem richtigen Weg und nach den richtigen Menschen, die einem ihr Wissen übermitteln. So entsteht eine neue Dynamik zwischen Lernenden und Lehrenden. 
+Auf zu neuem Wissen!
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e13">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Hanna-Gaertner.png" alt="" />
+    </div>
+    <span class="name">Hanna Gärtner</span>
+  </a>
+  <div class="popup_wrap" id="person-e13">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Hanna-Gaertner.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Hanna Gärtner</h2>
+      <p>
+        Warum ich nach 11 Jahren die Schule verlassen habe und jetzt bei Methodos bin?
+Ganz einfach aus dem Grund, weil das Lernen bei Methodos mehr Spaß macht, ich meine Zeit so einteilen kann, wie es für mich gut ist und ganz nebenbei lerne ich auch noch, wie man einen Verein organisiert und führt. Das Ziel ist zwar das Abi, allerdings glaube ich, dass ich bei Methodos viel mehr als nur das lerne, was ich für das Abi brauche, wie es glaube ich in der Schule der Fall wäre.
+Und was gibt es besseres als Dinge zu lernen, die einem für das Leben etwas bringen, und nicht gelernt werden, um nach den Prüfungen zum größten Teil wieder vergessen zu werden...
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e14">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Hannah-Gruner.png" alt="" />
+    </div>
+    <span class="name">Hannah Gruner</span>
+  </a>
+  <div class="popup_wrap" id="person-e14">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Hannah-Gruner.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Hannah Gruner</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e15">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Helen-Britt.png" alt="" />
+    </div>
+    <span class="name">Helen Britt</span>
+  </a>
+  <div class="popup_wrap" id="person-e15">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Helen-Britt.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Helen Britt</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e16">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Ida-Braun.png" alt="" />
+    </div>
+    <span class="name">Ida Braun</span>
+  </a>
+  <div class="popup_wrap" id="person-e16">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Ida-Braun.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Ida Braun</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e17">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Indra-Marquard.png" alt="" />
+    </div>
+    <span class="name">Indra Marquard</span>
+  </a>
+  <div class="popup_wrap" id="person-e17">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Indra-Marquard.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Indra Marquard</h2>
+      <p>
+        Ich habe mich für methodos entschieden, weil ich selbständig mit anderen motivierten Leuten lernen will. Ich habe schon in der Vergangenheit Erfahrungen mit dieser Art des Lernens gemacht und habe davon sehr profitiert.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e18">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Johanna-Bianchi.png" alt="" />
+    </div>
+    <span class="name">Johanna Bianchi</span>
+  </a>
+  <div class="popup_wrap" id="person-e18">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Johanna-Bianchi.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Johanna Bianchi</h2>
+      <p>
+        Lernen durch sich selbst mach das Lernen erst lebenswert und das Leben erst lernenswert 
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e19">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Jonas-Kimmig.png" alt="" />
+    </div>
+    <span class="name">Jonas Kimmig</span>
+  </a>
+  <div class="popup_wrap" id="person-e19">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Jonas-Kimmig.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Jonas Kimmig</h2>
+      <p>
+        Ich mache mein Abitur bei Methodos, weil die Lehrer individuell auf mich eingehen können und ich die Möglichkeit habe, meinen Unterricht selbst zu gestalten um ihn so für mich interessant zu machen.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e20">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Jonas-Rees.png" alt="" />
+    </div>
+    <span class="name">Jonas Rees</span>
+  </a>
+  <div class="popup_wrap" id="person-e20">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Jonas-Rees.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Jonas Rees</h2>
+      <p>
+        Im Laufe meines schulischen Werdegangs, habe ich unterschiedliche Schulsysteme kennengelernt. Aus den Erfahrungen die ich auf diese weise gesammelt habe, ist nun die Entscheidung entstanden, den Selbstorganisierten Weg den mir Methodos ermöglicht zu gehen. Auch nach dem ich nun schon einige Wochen den Alltag von Methodos miterlebt habe, kann ich sagen das meine Motivation mir mein Abitur “selbst” zu erarbeiten immer noch vorhanden bzw. sogar gestiegen ist.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e21">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Jonathan-Mink.png" alt="" />
+    </div>
+    <span class="name">Jonathan Mink</span>
+  </a>
+  <div class="popup_wrap" id="person-e21">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Jonathan-Mink.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Jonathan Mink</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e22">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Joscha-Schaumann.png" alt="" />
+    </div>
+    <span class="name">Joscha Schaumann</span>
+  </a>
+  <div class="popup_wrap" id="person-e22">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Joscha-Schaumann.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Joscha Schaumann</h2>
+      <p>
+        Für mich ist Methodos eine Gemeinschaft in der jeder als Individuum selbst an seinen eigenen Themen arbeiten kann und gleichzeitig sich mit seiner Persönlichkeit in das Vereinsleben und den gemeinsamen „Prozess“ einbringen kann.
+Das frei lernen ist für mich das lernen der Zukunft, denn nur so kann eine Verantwortungsübernahme für sich selbst und später auch für andere gelernt werden. Genau diese Eigenschaft wird in Zukunft in unser Gesellschaft an Bedeutung gewinnen. Verantwortung zu übernehmen setzt eine Freiheit voraus. Wo ich nicht frei bin und mein Tun nicht selbst steuern kann, ist eine Verantwortungsübernahme nicht möglich. Die Reife für die zugrundeliegende Ethik einer Verantwortungsübernahme muss von jedem Individuum selbst errungen werden. Und das bleibt eine lebenslange Aufgabe für jeden Einzelnen, die jeden auch mit der Schönheit einer weiteren Persönlichkeitsreifung belohnt.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e23">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Jule-Haefner.png" alt="" />
+    </div>
+    <span class="name">Jule Häfner</span>
+  </a>
+  <div class="popup_wrap" id="person-e23">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Jule-Haefner.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Jule Häfner</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e24">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Katharina-Willrett.png" alt="" />
+    </div>
+    <span class="name">Katharina Willrett</span>
+  </a>
+  <div class="popup_wrap" id="person-e24">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Katharina-Willrett.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Katharina Willrett</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e25">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Kolja-Schumann.png" alt="" />
+    </div>
+    <span class="name">Kolja Schumann</span>
+  </a>
+  <div class="popup_wrap" id="person-e25">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Kolja-Schumann.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Kolja Schumann</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e26">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Laila-Urban.png" alt="" />
+    </div>
+    <span class="name">Laila Urban</span>
+  </a>
+  <div class="popup_wrap" id="person-e26">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Laila-Urban.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Laila Urban</h2>
+      <p>
+        Ich habe das Gefühl, bei Methodos meinen Weg zum Abitur gefunden zu haben. Durch das Lernen in Gruppen und die Selbstverantwortung, die wir tragen, fällt es mir viel leichter mich zu motivieren und ich beginne Eigeninteresse für schulische Themen zu entwickeln.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e27">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Lea-Kammerer.png" alt="" />
+    </div>
+    <span class="name">Lea Kammerer</span>
+  </a>
+  <div class="popup_wrap" id="person-e27">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Lea-Kammerer.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Lea Kammerer</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e28">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Leander-Brandenburg.png" alt="" />
+    </div>
+    <span class="name_2">Leander Brandenburg</span>
+  </a>
+  <div class="popup_wrap" id="person-e28">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Leander-Brandenburg.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Leander Brandenburg</h2>
+      <p>
+        methodos? -Geil
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e29">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Linn-Lammersmann.png" alt="" />
+    </div>
+    <span class="name_2">Linn Lammersmann</span>
+  </a>
+  <div class="popup_wrap" id="person-e29">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Linn-Lammersmann.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Linn Lammersmann</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e30">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Lola-Buehler.png" alt="" />
+    </div>
+    <span class="name">Lola Bühler</span>
+  </a>
+  <div class="popup_wrap" id="person-e30">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Lola-Buehler.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Lola Bühler</h2>
+      <p>
+        Ich finde methodos einfach MegaHammerSuperCool...Ich habe hier die Zeit und die Lust, zusammen mit anderen motivierten Leuten und der Unterstützung unserer Lehrer*innen den Abiturstoff zu erarbeiten.Es geht mir nicht nur um das Abitur an sich, sondern auch um die damit verbundenen Erfahrungen und die manchmal langsamen, aber dennoch sehr hilfreichen Lernprozesse, von welchen man auch nachhaltig profitieren kann. Zudem kann ich bei methodos die Organisation und die damit zusammenhängenden Aufgaben selbst in die Hand nehmen und gemeinsam mit den anderen so lange darüber diskutieren, bis wir eine gute Lösung gefunden haben:) 
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e31">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Manfred-Hieber.png" alt="" />
+    </div>
+    <span class="name">Manfred Hieber</span>
+  </a>
+  <div class="popup_wrap" id="person-e31">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Manfred-Hieber.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Manfred Hieber</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e32">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Manos-Junker.png" alt="" />
+    </div>
+    <span class="name">Manos Junker</span>
+  </a>
+  <div class="popup_wrap" id="person-e32">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Manos-Junker.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Manos Junker</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e33">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Marie-Dressel.png" alt="" />
+    </div>
+    <span class="name">Marie Dressel</span>
+  </a>
+  <div class="popup_wrap" id="person-e33">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Marie-Dressel.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Marie Dressel</h2>
+      <p>
+        Ich mache Methodos, weil das für mich der richtige Weg ist um mein Abitur zu machen. Außerdem lerne ich Verantwortung zu übernehmen und das Lernen macht mir Spaß!
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e34">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Mariela-Manz.png" alt="" />
+    </div>
+    <span class="name">Mariela Manz</span>
+  </a>
+  <div class="popup_wrap" id="person-e34">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Mariela-Manz.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Mariela Manz</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e35">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Marvin-Cordes.png" alt="" />
+    </div>
+    <span class="name">Marvin Cordes</span>
+  </a>
+  <div class="popup_wrap" id="person-e35">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Marvin-Cordes.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Marvin Cordes</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e36">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Mathis-Herre.png" alt="" />
+    </div>
+    <span class="name">Mathis Herre</span>
+  </a>
+  <div class="popup_wrap" id="person-e36">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Mathis-Herre.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Mathis Herre</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e37">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Max-Ziegler.png" alt="" />
+    </div>
+    <span class="name">Max Ziegler</span>
+  </a>
+  <div class="popup_wrap" id="person-e37">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Max-Ziegler.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Max Ziegler</h2>
+      <p>
+        Eine solche Freiheit wie unsere Generation hatten wohl kaum junge Menschen vor uns. Diese Freiheit zu gestalten und selbstbestimmt zu leben ist eine riesige Chance.  Die Regelschulen nehmen einem diese Chance, was mich sehr frustriert und enttäuscht hat. Methodos gibt mir jetzt die Möglichkeit einen anderen Weg zum Abitur mit Gleichgesinnten zu gehen.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e38">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Melissa-Rahmani.png" alt="" />
+    </div>
+    <span class="name">Melissa Rahmani</span>
+  </a>
+  <div class="popup_wrap" id="person-e38">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Melissa-Rahmani.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Melissa Rahmani</h2>
+      <p>
+        Ich mache Methodos, da ich gerne Lerne , um Dinge zu verstehen und nicht um die nächste Arbeit zu bestehen.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e39">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Myriam-Brosemer.png" alt="" />
+    </div>
+    <span class="name">Myriam Brosemer</span>
+  </a>
+  <div class="popup_wrap" id="person-e39">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Myriam-Brosemer.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Myriam Brosemer</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e40">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Noah-Rees.png" alt="" />
+    </div>
+    <span class="name">Noah Rees</span>
+  </a>
+  <div class="popup_wrap" id="person-e40">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Noah-Rees.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Noah Rees</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e41">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Paola-Murdolo.png" alt="" />
+    </div>
+    <span class="name">Paola Murdolo</span>
+  </a>
+  <div class="popup_wrap" id="person-e41">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Paola-Murdolo.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Paola Murdolo</h2>
+      <p>
+        Zu methodos gehen bedeutete für mich die Möglichkeit zu haben, Zeit für all die neuen Dinge die ich lerne zu nehmen um sie wirklich zu verstehen. Zuvor hatte ich die Erfahrung gemacht, dass durch die Menge an Hausaufgaben und Unterrichtstunden, mein Lernen mehr für die Note als für den Inhalt waren. Bei methodos kann ich nun all die neuen Themen auf meine Weise bearbeiten und für mich verinnerlichen. Das besondere bei methodos für mich ist außerdem, auf Augenhöhe mit meinen Lehrern und Mitschülern zu sein. Dies ermöglicht mir, mich wirklich auf das Lernen zu konzentrieren und dabei motiviert sowohl miteinander als auch voneinander zu lernen. Jede Frage ist willkommen, jeder Fehler gehört dazu, denn wir sind hier weil wir lernen wollen. 
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e42">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Pascal-Vielberth.png" alt="" />
+    </div>
+    <span class="name">Pascal Vielberth</span>
+  </a>
+  <div class="popup_wrap" id="person-e42">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Pascal-Vielberth.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Pascal Vielberth</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e43">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Paula-Pitsch.png" alt="" />
+    </div>
+    <span class="name">Paula Pitsch</span>
+  </a>
+  <div class="popup_wrap" id="person-e43">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Paula-Pitsch.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Paula Pitsch</h2>
+      <p>
+        Freiwillig Politik wählen, Spanisch innerhalb von 8 Monaten lernen, Mathe selbstständig erarbeiten...okay cool Stop, hä, was ich??<br><br>
+Jap, tatsächlich! <br>
+Warum? Kein Plan du echt, frag doch methodos.<br><br>
+Hi ich bin Paula, <br>
+18 und Teil von diesem coolen Verein.
+methodos bedeutet für mich lernen auf allen Ebenen. Lernen für's Abitur, lernen einen Verein zu leiten, lernen von tollen Menschen, lernen mit tollen Menschen, lernen das lernen zu lieben, lernen um zu wissen, lernen für mich selbst, lernen für's Leben.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e44">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Pawel-Marti.png" alt="" />
+    </div>
+    <span class="name">Pawel Marti</span>
+  </a>
+  <div class="popup_wrap" id="person-e44">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Pawel-Marti.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Pawel Marti</h2>
+      <p>
+        methodos - Der Weg ist das Ziel<br>
+Methodos ist für mich der richtige Weg mich auf das Abitur vorzubereiten. Ich genieße es in diesem entspannten, überschaubaren Umfeld zu lernen. Dieses wird einerseits durch unsere Lehrer ermöglicht. Sie kommen gerne und teilen ihren an Erfahrung und Wissen reichen Schatz mit uns. Andererseits wird es auch durch uns selbst gefördert. Wir haben uns selbst eingeteilt wann, wo und wieviel wir lernen wollen. Darüber hinaus habe ich mich bewusst für dieses Projekt entschieden. Diese drei Aspekte ergeben – summa summarum – individuell eine Balance zwischen Unterricht (durch unsere Lehrenden) und Selbst-Lernen (alleine oder in Gruppen). Diese Gegebenheiten geben mir Motivation und Kraft, das Licht am Ende des Tunnels immer vor Augen zu haben.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e45">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Paula-Rahmelow.png" alt="" />
+    </div>
+    <span class="name">Paula Rahmelow</span>
+  </a>
+  <div class="popup_wrap" id="person-e45">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Paula-Rahmelow.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Paula Rahmelow</h2>
+      <p>
+        Methodos ist für mich die beste Möglichkeit ohne Druck zu lernen.
+Hier kann ich so sein wie ich will.
+Ich kann in meinem eigenen Tempo lernen und muss mich nicht alle zwei Wochen auf eine Arbeit oder
+einen Test vorbereiten. Sondern ich lerne für ein einziges Ziel, das Abitur.
+Und hier macht mir das ganze auch noch Spaß!
+Ich komme hier mit Menschen zusammen, die sich gegenseitig helfen und motivieren ihre Ziele zu
+verfolgen und zu erleben.
+Auch wenn es anfangs nicht so einfach ist, sich an diese totale Veränderung zu gewöhnen, dass ich mir
+jetzt keinen Druck mehr machen muss und einfach auch sagen könnte: „Das mit dem Abi in diesem Jahr
+ist nicht meins, also nehme ich mir einfach noch ein Jahr zeit.“, ist es doch eine wahnsinnig tolle
+Erfahrung.
+Es ist ein tolles Gefühl, endlich nicht mehr so auf Lehrer angewiesen zu sein, sondern selbst bestimmen
+zu können wann ich was mache. Und besonders die Möglichkeit, dass ich die Chance habe, nicht nur für mich, etwas zu verändern sondern auch meinen Teil zur Gruppe beizutragen ist einfach schön.
+Besonders weil es hier funktioniert seine Meinung zusagen und diese die Gruppe und das tolle Feeling
+hier auch weiterbringen. 
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e46">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Pina-Haas.png" alt="" />
+    </div>
+    <span class="name">Pina Haas</span>
+  </a>
+  <div class="popup_wrap" id="person-e46">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Pina-Haas.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Pina Haas</h2>
+      <p>
+        Ich mache mein Abitur bei Methodos, weil ich es hier aus Eigeninitiative machen und viel mitentscheiden kann. Dabei werde ich über die Schulthemen hinaus vieles lernen. Ich freue mich, mit motivierten Leuten zusammen Themen zu erarbeiten und mit den LehrerInnen ein gutes und gleichberechtigtes Verhältnis zu haben. Ich finde die Idee des selbstbestimmten Lernens gut und möchte meinen Teil dazu beitragen, dass mehr SchülerInnen die Möglichkeit bekommen, ihre Bildung selber in die Hand zu nehmen.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e47">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Raphael-Wagner.png" alt="" />
+    </div>
+    <span class="name">Raphael Wagner</span>
+  </a>
+  <div class="popup_wrap" id="person-e47">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Raphael-Wagner.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Raphael Wagner</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e48">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Ronja-Metzger.png" alt="" />
+    </div>
+    <span class="name">Ronja Metzger</span>
+  </a>
+  <div class="popup_wrap" id="person-e48">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Ronja-Metzger.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Ronja Metzger</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e49">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Samson-Fischer.png" alt="" />
+    </div>
+    <span class="name">Samson Fischer</span>
+  </a>
+  <div class="popup_wrap" id="person-e49">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Samson-Fischer.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Samson Fischer</h2>
+      <p>
+        Mein Wecker klingelt um 6:30 Uhr" - das war damals!<br>
+Hier kann ich selbst entscheiden, wann es für mich am besten ist zu lernen. Hier fühlen sich 3 Stunden Unterricht an wie 3 gute, lehrreiche Stunden und nicht wie sinnloses rumsitzen. Hier gibt es niemand der im Unterricht stört oder sowas lächerliches. Hier findet man ausschließlich motivierte und interessierte Menschen.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e50">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Simon-Blauth.png" alt="" />
+    </div>
+    <span class="name">Simon Blauth</span>
+  </a>
+  <div class="popup_wrap" id="person-e50">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Simon-Blauth.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Simon Blauth</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e51">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Simon-Valentin.png" alt="" />
+    </div>
+    <span class="name">Simon Valentin</span>
+  </a>
+  <div class="popup_wrap" id="person-e51">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Simon-Valentin.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Simon Valentin</h2>
+      <p>
+        Methodos gibt mir die Möglichkeit, den Abiturstoff effektiv und selbstbestimmt gemeinsam mit Mitstreitern zu erarbeiten. Nebenbei habe ich so die Möglichkeit, meine außerschulischen Interessen zu verfolgen, weil ich meine Zeit flexibler einteilen kann.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e52">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Tatjana-Wittchen.png" alt="" />
+    </div>
+    <span class="name">Tatjana Wittchen</span>
+  </a>
+  <div class="popup_wrap" id="person-e52">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Tatjana-Wittchen.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Tatjana Wittchen</h2>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e53">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Timna-Koerber.png" alt="" />
+    </div>
+    <span class="name">Timna Körber</span>
+  </a>
+  <div class="popup_wrap" id="person-e53">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Timna-Koerber.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Timna Körber</h2>
+      <p>
+        Ich bin bei methodos, da ich denke, dass das der beste Weg für mich zum Abi ist. Hier kann ich mir meine Lernzeiten selber einteilen und mit vielen interessierten und motivierten Leuten gemeinsam lernen. Durch diese Art zu arbeiten erhoffe ich mir, mehr Freude an den schulischen Themen zu entwickeln und lerne nebenbei noch, verschiedene Sachen zu organisieren.
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e54">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Tim-Henn.png" alt="" />
+    </div>
+    <span class="name">Tim Henn</span>
+  </a>
+  <div class="popup_wrap" id="person-e54">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Tim-Henn.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Tim Henn</h2>
+      <p>
+        Mein kleiner Bruder sagt „So viel Verantwortung ist doch voll Kacke".
+Aber das stimmt nicht, denn Verantwortung bringt auch Freiheiten.
+Mit konzentriertem und effektivem Unterricht, Spaß am Lernen und der eigenen Gestaltung des Lernens zusammen mit ner echt coolen Gruppe zum Abitur? Und da kann ich als Schüler dann auch noch bestimmen was abgeht? Hammer!
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+<li class="team-member">
+  <a class="image-wrapper" href="/ehemalige" data-tab="person-e55">
+    <div class="team-image">
+      <img src="images/personen/ehemalige/Yonah-Mamani-Bath.png" alt="" />
+    </div>
+    <span class="name">Yonah Mamani Bath</span>
+  </a>
+  <div class="popup_wrap" id="person-e55">
+    <div class="overlay"></div>
+    <div class="popup_box">
+    <div class="close_btn"></div>
+    <div class="left_image">
+      <img src="images/personen/ehemalige/Yonah-Mamani-Bath.png" alt="" />
+    </div>
+    <div class="right_content">
+      <h2>Yonah Mamani Bath</h2>
+      <p>
+        Ich bin bei methodos, weil ich mir nach vielen Jahren auf der Kapriole, einer demokratischen Schule, nicht mehr vorstellen konnte, eine "normale" Schule zu besuchen und weil ich hier in einer Gruppe netter und motivierter Menschen auf meine Weise und in meinem Tempo lernen kann.
+Hier macht mir Lernen spaß, soweit Lernen halt Spaß machen kann :) 
+      </p>
+    </div>
+  </div>
+  </div>
+</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col">
+            <h4>methodos</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aktuelles.html">Aktuelles</a></li>
+              <li><a href="buecher.html">Bücher</a></li>
+              <li><a href="impressum.html">Impressum</a></li>
+              <li>
+                <a href="datenschutzerklaerung.html">Datenschutzerklärung</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Über uns</h4>
+            <ul>
+              <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+              <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+              <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+              <li><a href="ueber_uns.html#/verein">Verein</a></li>
+              <li><a href="ueber_uns.html#/presse">Presse</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Mitglieder*innen</h4>
+            <ul>
+              <li>
+                <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+              </li>
+              <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+              <li><a href="mitglieder.html#/ehemalige">Ehemalige</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Unterstützen</h4>
+            <ul>
+              <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+              <li>
+                <a href="unterstuetzen.html#/foerdermitglieder*innen"
+                  >Fördermitglieder*innen</a
+                >
+              </li>
+              <li><a href="unterstuetzen.html#/sponsoren">Sponsoren</a></li>
+            </ul>
+            <div class="social-links">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope"></span
+              ></a>
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="copyright-text">
+          <p>
+            Copyright <i class="fa fa-copyright" aria-hidden="true"></i>
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+            Alle Rechte vorbehalten | Diese Webseite wurde erstellt von
+            <a href="http://janoschkoehler.de" target="_blank"
+              >Janosch Köhler</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/index.js"></script>
+    <script src="js/smoothscrolling.js"></script>
+  </body>
+</html>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+      crossorigin="anonymous"
+    />
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-min.js"></script>
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-ease-functions-min.js"></script>
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.min.js"
+      integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
+      crossorigin="anonymous"
+    ></script>
+    <link rel="icon" href="icon/flavicon.ico" />
+    <title>methodos e.V.</title>
+  </head>
+  <body onload="init()">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/logo/methodos-logo_sw.png" alt="" />
+      </a>
+      <div class="bar">
+        <label for="btn" class="icon">
+          <span class="fa fa-bars"></span>
+        </label>
+      </div>
+      <input type="checkbox" id="btn" />
+      <ul class="menubar">
+        <li><a href="index.html" class="link">Home</a></li>
+        <li><a href="aktuelles.html" class="link">Aktuelles</a></li>
+        <li>
+          <label for="btn-1" class="show"
+            ><span><a href="ueber_uns.html">Über uns</a></span
+            ><span class="fa fa-plus ico1"></span
+          ></label>
+          <a href="ueber_uns.html">Über uns</a>
+          <input type="checkbox" id="btn-1" class="btn-1" />
+          <ul>
+            <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+            <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+            <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+            <li><a href="ueber_uns.html#/verein">Verein</a></li>
+            <li class="cornerA"><a href="ueber_uns.html#/presse">Presse</a></li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-2" class="show"
+            ><span><a href="mitglieder.html">Mitglieder*innen</a></span
+            ><span class="fa fa-plus ico2"></span
+          ></label>
+          <a href="mitglieder.html">Mitglieder*innen</a>
+          <input type="checkbox" id="btn-2" class="btn-2" />
+          <ul>
+            <li>
+              <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+            </li>
+            <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+            <li class="cornerA">
+              <a href="mitglieder.html#/ehemalige">Ehemalige</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-3" class="show"
+            ><span><a href="unterstuetzen.html">Unterstützen</a></span
+            ><span class="fa fa-plus ico3"></span
+          ></label>
+          <a href="unterstuetzen.html">Unterstützen</a>
+          <input type="checkbox" id="btn-3" class="btn-3" />
+          <ul>
+            <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+            <li>
+              <a href="unterstuetzen.html#/foerdermitglieder*innen"
+                >Fördermitglieder*innen</a
+              >
+            </li>
+            <li class="cornerA">
+              <a href="unterstuetzen.html#/sponsoren">Sponsoren</a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="buecher.html" class="link">Bücher</a></li>
+        <li class="mobile">
+          <a href="mailto:methodos.ev@gmail.com"
+            ><span class="fa fa-envelope-o"></span
+          ></a>
+          <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+            ><span class="fa fa-instagram"></span
+          ></a>
+        </li>
+        <li>
+          <a class="desktop" href="#"><span class="fa fa-link"></span></a>
+          <ul>
+            <li class="iconlist">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope-o"></span
+              ></a>
+            </li>
+            <li class="iconlist cornerA">
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <!-- <div class="parallax-img">
+        <img id="i" class="parallax-img" src="images/startseite.jpg" alt="" />
+      </div> -->
+      <div class="text-wrapper">
+        <h1 class="headline">Bücher</h1>
+      </div>
+      <a class="scroll-down" href="#/main"><span></span></a>
+    </section>
+    <section id="/main" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Bücher</h1>
+          <div class="box-line"></div>
+          <p>
+            Mit und von methodos sind bereits zwei Bücher entstanden:
+          </p>
+          <br />
+          <h2>Revolution im Klassenzimmer</h2>
+          <br />
+          <img
+            width="200"
+            src="images/buecher/methodos_buch_revolution_im_klassenzimmer.jpg"
+            alt=""
+          />
+          <br />
+          <br />
+          <p>
+            Das Buch über methodos ist im Oktober 2012 im Herder-Verlag
+            erschienen!
+            <br />
+            <br />
+            Einige Texte, vor allem zu konkreten Fragen rund um die Organisation
+            von methodos, die keinen Eingang in das Buch gefunden haben, finden
+            Sie
+            <a
+              href="http://www.methodos-ev.org/files/Dateien/Inhalte/Dokumente/OrgakapitelWebsite.pdf"
+              target="_blank"
+              >hier</a
+            >.
+          </p>
+          <br />
+          <h3>Zum Inhalt des Buches:</h3>
+          <br />
+          <p>
+            Revolution im Klassenzimmer – wenn Schüler*innen ihre eigene Schule
+            gründen. Gefrustete Schüler*innen, überforderte Lehrer*innen,
+            vollgestopfte Lehrpläne, schlechte Leistungen, wenig Raum für
+            Individualität und Kreativität – so ist der Alltag an vielen
+            deutschen Schulen. Aber es geht auch anders: 2007 meldete sich eine
+            kleine Gruppe Freiburger Schüler*innen von der Regelschule ab,
+            organisierte einen Unterrichtsraum, stellte selbst ihren Lehrplan
+            zusammen und engagierte Lehrer*innen, die ihnen dort helfen sollten,
+            wo sie selbst nicht weiterkamen. „methodos“ nannten sie ihr Projekt
+            und mittlerweile bereitet sich der fünfte Jahrgang auf ein “Abi ohne
+            Schule” vor. Wie genau das gelungen ist und welche Vorteile
+            „methodos“ gegenüber einer Regelschule hat, erläutert Alia Ciobanu,
+            die gerade selbst ihr Abitur in Eigenregie gemacht hat, in ihrem
+            neuen Buch Revolution im Klassenzimmer: Ein Beitrag zur aktuellen
+            Bildungsdebatte, der nicht aus der Sicht von außenstehenden
+            Experten, sondern von den Betroffenen selbst verfasst ist und eine
+            Perspektive eröffnet, die Schüler*innen, Eltern, Pädagogen sowie
+            Bildungsinstitutionen gleichermaßen interessiert.
+          </p>
+          <br />
+          <h2>Mathe - STEPS TO PEAK, Analysis Teil</h2>
+          <br />
+          <img
+            width="320"
+            src="images/buecher/Buecher-Dieter_ueberholt_2-8951de7b.png"
+            alt=""
+          />
+          <br />
+          <br />
+          <p>
+            Es gibt jetzt den Analysis Teil des Mathebuches STEPS TO PEAK zum
+            eigenständigen Lernen.
+            <br />
+            <br />
+            Das Buch STEPS TO PEAK ist mit und für die jungen Leute entstanden,
+            die wie <a href="index.html">methodos</a> in Freiburg ihr Lernen
+            selbst in die Hand genommen haben. Dieser Teil des Buches beinhaltet
+            alles an Mathematik, was du für Analysis in Baden-Württemberg
+            brauchst. Es ist so geschrieben, dass du es gut lesen und verstehen
+            kannst.
+          </p>
+          <p>
+            Hier findest du den
+            <a
+              href="http://www.methodos-ev.org/files/Dateien/Inhalte/Dokumente/Analysis%201.%20Teil.pdf"
+              target="_blank"
+              >ersten Teil</a
+            >
+            und den
+            <a
+              href="http://www.methodos-ev.org/files/Dateien/Inhalte/Dokumente/Analysis%202.%20Teil.pdf"
+              target="_blank"
+              >zweiten Teil</a
+            >
+            des Lernmaterials.
+            <br />
+            <br />
+            Hier ist noch ein
+            <a
+              href="https://drive.google.com/file/d/1fOonRPVdlIMsSd_KlT4-8dhVd8NiOURt/view"
+              target="_blank"
+              >Google Drive Link</a
+            >.
+          </p>
+          <br />
+          <h4>Dieter Markert:</h4>
+          <div class="autor-box">
+            <img src="images/buecher/Dieter_Markert.png" alt="" />
+            <p>
+              Diplom-Mathematiker, mehrjährige Tätigkeit am Deutschen Institut
+              für Fernstudien (DIFF) als Mitarbeiter und im Wissenschaftlichen
+              Beirat. Anschließend Lehrer in nahezu allen Schularten. Zuletzt
+              Leiter des Technischen Gymnasiums Emmendingen. Autor von
+              “Aufgabenstellen im Mathematikunterricht” und Mitautor der Reihe
+              “Mathematik konkret” bei Herder (vergriffen); Autor und Mitautor
+              zahlreicher Schulbücher.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col">
+            <h4>methodos</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aktuelles.html">Aktuelles</a></li>
+              <li><a href="buecher.html">Bücher</a></li>
+              <li><a href="impressum.html">Impressum</a></li>
+              <li>
+                <a href="datenschutzerklaerung.html">Datenschutzerklärung</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Über uns</h4>
+            <ul>
+              <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+              <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+              <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+              <li><a href="ueber_uns.html#/verein">Verein</a></li>
+              <li><a href="ueber_uns.html#/presse">Presse</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Mitglieder*innen</h4>
+            <ul>
+              <li>
+                <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+              </li>
+              <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+              <li><a href="mitglieder.html#/ehemalige">Ehemalige</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Unterstützen</h4>
+            <ul>
+              <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+              <li>
+                <a href="unterstuetzen.html#/foerdermitglieder*innen"
+                  >Fördermitglieder*innen</a
+                >
+              </li>
+              <li><a href="unterstuetzen.html#/sponsoren">Sponsoren</a></li>
+            </ul>
+            <div class="social-links">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope"></span
+              ></a>
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="copyright-text">
+          <p>
+            Copyright <i class="fa fa-copyright" aria-hidden="true"></i>
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+            Alle Rechte vorbehalten | Diese Webseite wurde erstellt von
+            <a href="http://janoschkoehler.de" target="_blank"
+              >Janosch Köhler</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/index.js"></script>
+    <script src="js/smoothscrolling.js"></script>
+  </body>
+</html>

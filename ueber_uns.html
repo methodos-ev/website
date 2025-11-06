@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+      crossorigin="anonymous"
+    />
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-min.js"></script>
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-ease-functions-min.js"></script>
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.min.js"
+      integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
+      crossorigin="anonymous"
+    ></script>
+    <link rel="icon" href="icon/flavicon.ico" />
+    <title>methodos e.V.</title>
+  </head>
+  <body onload="init()">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/logo/methodos-logo_sw.png" alt="" />
+      </a>
+      <div class="bar">
+        <label for="btn" class="icon">
+          <span class="fa fa-bars"></span>
+        </label>
+      </div>
+      <input type="checkbox" id="btn" />
+      <ul class="menubar">
+        <li><a href="index.html" class="link">Home</a></li>
+        <li><a href="aktuelles.html" class="link">Aktuelles</a></li>
+        <li>
+          <label for="btn-1" class="show"
+            ><span><a href="ueber_uns.html">Über uns</a></span
+            ><span class="fa fa-plus ico1"></span
+          ></label>
+          <a href="ueber_uns.html">Über uns</a>
+          <input type="checkbox" id="btn-1" class="btn-1" />
+          <ul>
+            <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+            <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+            <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+            <li><a href="ueber_uns.html#/verein">Verein</a></li>
+            <li class="cornerA"><a href="ueber_uns.html#/presse">Presse</a></li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-2" class="show"
+            ><span><a href="mitglieder.html">Mitglieder*innen</a></span
+            ><span class="fa fa-plus ico2"></span
+          ></label>
+          <a href="mitglieder.html">Mitglieder*innen</a>
+          <input type="checkbox" id="btn-2" class="btn-2" />
+          <ul>
+            <li>
+              <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+            </li>
+            <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+            <li class="cornerA">
+              <a href="mitglieder.html#/ehemalige">Ehemalige</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-3" class="show"
+            ><span><a href="unterstuetzen.html">Unterstützen</a></span
+            ><span class="fa fa-plus ico3"></span
+          ></label>
+          <a href="unterstuetzen.html">Unterstützen</a>
+          <input type="checkbox" id="btn-3" class="btn-3" />
+          <ul>
+            <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+            <li>
+              <a href="unterstuetzen.html#/foerdermitglieder*innen"
+                >Fördermitglieder*innen</a
+              >
+            </li>
+            <li class="cornerA">
+              <a href="unterstuetzen.html#/sponsoren">Sponsoren</a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="buecher.html" class="link">Bücher</a></li>
+        <li class="mobile">
+          <a href="mailto:methodos.ev@gmail.com"
+            ><span class="fa fa-envelope-o"></span
+          ></a>
+          <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+            ><span class="fa fa-instagram"></span
+          ></a>
+        </li>
+        <li>
+          <a class="desktop" href="#"><span class="fa fa-link"></span></a>
+          <ul>
+            <li class="iconlist">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope-o"></span
+              ></a>
+            </li>
+            <li class="iconlist cornerA">
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <!-- <div class="parallax-img">
+        <img id="i" class="parallax-img" src="images/startseite.jpg" alt="" />
+      </div> -->
+      <div class="text-wrapper">
+        <h1 class="headline">Über uns</h1>
+      </div>
+      <a class="scroll-down" href="#/main"><span></span></a>
+    </section>
+    <section id="/main" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Unser Video</h1>
+          <div class="box-line"></div>
+          <iframe
+            class="YT-Video"
+            src="https://www.youtube.com/embed/Db9rhv5ik0M"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+          <br />
+          <br />
+          Wir sind eine Gruppe junger Menschen, die den Weg zum Abitur selbst in
+          die Hand genommen haben.
+          <br />
+          <br />
+          Aber wie sieht das konkret aus?
+          <br />
+          <br />
+          Jede*r von uns hat "seine*ihre" Fächer innerhalb der Möglichkeiten der
+          Schulfremdenprüfung zum Abitur in Baden-Württemberg. In der Regel sind
+          für all diese Fächer Lehrer*innen bei methodos angestellt, die uns in
+          der Vorbereitung auf die Prüfung unterstützen. Jeden Tag kommen nach
+          einem festen, aber nicht unveränderbaren Stundenplan ca. 3-5
+          Lehrer*innen und unterrichten in 1,5- oder 2-Stunden-Blöcken. Dadurch
+          haben die meisten etwa 3 Zeitstunden Unterricht pro Tag. Der früheste
+          Unterricht beginnt übrigens momentan um 8:30 Uhr.
+          <br />
+          <br />
+          Hinzu kommen unser Orga-Treffen zweimal in der Woche. Hier besprechen
+          wir, was erledigt werden muss und verteilen Aufgaben. Diese sind z.B.
+          Mails beantworten, Veranstaltungen wahrnehmen, Terminkoordination und
+          alles was sonst in einem Verein so anfällt. Außerdem bleibt Zeit für
+          "offizielle" Diskussion über alle möglichen vereins- oder
+          unterrichtsrelevanten Themen. Auf dieser Basis werden dann in den
+          Orga-Sitzungen auch Entscheidungen wie z.B. über größere Anschaffungen
+          getroffen.
+          <br />
+          <br />
+          Neben den Lehrer*innenstunden und den Orga-Sitzungen gibt es noch
+          unser "Wie-geht's-mir-Treffen", welches immer freitags stattfindet:
+          unseren Wochenrückblick.
+          <br />
+          <br />
+          In der restlichen Zeit der Woche ist jede*r frei zu tun was er*sie mag
+          oder für nötig hält. Fast immer bleibt ein Teil der Gruppe zum
+          gemeinsamen Lernen in unseren Räumen im Haus der Jugend oder
+          verabredet sich dort für nach dem Mittagessen. Die Anderen lernen
+          daheim oder gehen völlig anderen Aktivitäten nach.
+          <br />
+          <br />
+          Alle sind für sich selbst und das Lernen verantwortlich, wir helfen
+          uns aber alle gegenseitig, wenn jemand irgendwo hängt. Eine
+          Anwesenheitspflicht gibt es nicht, auch hier ist die Eigeninitiative
+          aller gefragt. Alle sollten sich jedoch in die Organisation
+          einbringen, denn ohne läuft es nunmal leider nicht. Mit der Hilfe
+          aller macht die Vereinsarbeit aber Spass, verteilt sich sehr gut und
+          es gibt keinen Frust über das Engagement bzw. Nicht-Engagement
+          einzelner.
+          <br />
+          <br />
+          Es geht bei uns meist fröhlich zu, auch und gerade im Umgang mit den
+          Lehrer*innen. Dies brauchen wir wohl alle als Ausgleich zu der großen
+          Konzentration, die beim Lernen aufkommt. Großes Gelächter sorgt für
+          eine Stimmung, die sich von der in vielen Schulen grundsätzlich
+          unterscheidet und den Spaß am Lernen unterstützt.
+          <br />
+          <br />
+          Alle dürfen bei uns ihre Ideen einbringen, die Gruppe begeistern und
+          mitreißen, es sind keine Grenzen gesetzt. methodos lebt von den
+          Menschen, die das Projekt weiterführen, sich engagieren und immer
+          wieder kreative Lösungen für alle möglichen und unmöglichen Probleme
+          finden.
+        </div>
+      </div>
+    </section>
+    <section id="/geschichte" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Geschichte</h1>
+          <div class="box-line"></div>
+          <p>
+            <b>Am Anfang stand vor allem der Wille, etwas zu verändern.</b>
+            <br />
+            <br />
+            Im Sommer 2007 entwickelte eine Gruppe von 12.-Klässler*innen einer
+            Waldorfschule die Idee, den Weg zum Abitur, ohne Schule, selbst zu
+            realisieren. Was zu Anfang noch ein eher utopischer Impuls war,
+            wurde langsam aber sicher und mit viel Unterstützung von
+            beispielsweise Eltern und einigen Lehrer*innen zu einem greifbaren
+            Projekt.
+            <br />
+            <br />
+            Fern von festgefahrenen schulischen Hierarchien und Lehrer*innen,
+            die keine Freude daran hatten, auf die Interessen und Anregungen
+            ihrer Schüler*innen einzugehen, sollte eine echte Alternative zum
+            staatlichen Schulsystem geschaffen werden.
+            <br />
+            <br />
+            Letztendlich war es nur eine handvoll Schüler*innen, die sich auf
+            den scheinbar unsicheren Weg in Richtung Schulfremdenabitur machten.
+            Vor und in den Sommerferien des Jahres 2007 war viel zu tun: eine
+            rechtliche Grundlage für methodos musste geschaffen, ein geeigneter
+            Raum gefunden, Lehrer*innen angestellt und finanzielle Unterstützung
+            an verschiedensten Stellen angefragt werden. All diese Aufgaben
+            wurden nach und nach angegangen und gelöst, u.a. mit Hilfe von
+            Eltern und Lehrer*innen. methodos war also nicht von Anfang an ein
+            reines Schüler*innenprojekt, in dem alles völlig selbständig von den
+            Jugendlichen organisiert wird. Mit diesem Anspruch hätte methodos
+            nicht entstehen können.
+            <br />
+            <br />
+            Seit dem Schuljahr 2007/08 finden sich jedes Jahr erneut Jugendliche
+            und junge Erwachsene zusammen, die den Weg zum Abitur selbständig
+            und eigenverantwortlich angehen möchten. Sich von der Schule
+            abzumelden, vielleicht sogar für das Projekt nach Freiburg
+            umzuziehen und das Selbstvertrauen zu finden, um dem Abitur auf
+            diese Weise entgegen zu gehen, erfordert Mut. Gleichzeitig können
+            wir inzwischen jedoch weitgehend auf die Erfahrung der Vorjahre
+            zurückgreifen.
+            <br />
+            <br />
+            Während die Schüler*innen des ersten Durchgangs das Ziel verfolgten,
+            ihr Abitur innerhalb eines Jahres zu erreichen, ist das Projekt
+            inzwischen auf zwei Jahre Vorbereitungszeit angelegt. Dennoch steht
+            es steht es allen frei, das Abitur, dann zu absolvieren, wann er*sie
+            es eben möchte. <i>methodos</i> setzt auch hier keine Grenzen.
+            <br />
+            <br />
+            Weiterhin sind auch die Aufgaben neben der Abiturvorbereitung
+            vielfältig: Spendenanträge stellen, einen Verein führen,
+            Steuererklärung erstellen, Stundenpläne erstellen, E-Mails
+            beantworten, neue Räume suchen, oder auch diese Website erneuern...
+            Doch auch hier können die Erfahrungen aus den vergangenen Jahren
+            immer konstruktiv genutzt werden.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="/mitmachen" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Mitmachen</h1>
+          <div class="box-line"></div>
+          <p>
+            <b
+              >Du hast Lust, dich im kommenden Schuljahr 2022/23 bei und mit uns
+              auf dein Abitur vorzubereiten?</b
+            >
+            <br />
+            <br />
+            Dann schreib uns doch einfach eine Bewerbung an
+            <span
+              ><a href="mailto:methodos.ev@gmail.com"
+                >methodos.ev@gmail.com</a
+              ></span
+            >.
+            <br />
+            <br />
+            Bedingungen, um bei uns mitzumachen, gibt es eigentlich keine. Wir
+            suchen hauptsächlich aber Menschen, die motiviert sind Verantwortung
+            für sich und andere zu übernehmen, die sich im Team für den Verein
+            engagieren möchten und Lust haben, viel für das Abitur und das Leben
+            zu lernen.
+            <br />
+            <br />
+            Leider muss man auch seit 2021 einen
+            Realschulabschluss/Werkrealschulabschluss haben, um das
+            Schulfremdenabitur antreten zu können. Das ist keine Bedingung um
+            bei methodos mitzumachen, aber eben um an dem Schulfremdenabitur
+            teilzunehmen, was ja unser aller Ziel ist.
+            <br />
+            <br />
+            Falls du Interesse oder Fragen hast, schreib uns gerne einfach eine
+            Email. Wir geben unseren Bewerber*innnen auch immer erst einmal die
+            Möglichkeit, ein paar Tage bei uns zu hospitieren und sich so einen
+            Eindruck von unserem Alltag bei methodos zu verschaffen.
+            <br />
+            <br />
+            Wir freuen uns auf dich!
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="/lernen" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Lernen</h1>
+          <div class="box-line"></div>
+          <p>
+            Die freie Gestaltung der Lernmethodik bei methodos ist einer unserer
+            wichtigsten Grundsätze. Deshalb ändert sich das konkrete Lernkonzept
+            mit jeder neuen Gruppe erneut, da alle neuen Mitglieder es je nach
+            persönlichen Bedürfnissen anpassen können. Methodos lebt von den
+            Menschen, die da sind. Unverändert über die Jahre blieb bis heute,
+            dass sich das Lernen in Unterrichtsstunden mit Lehrer*innen und
+            »Selbstlernstunden« einteilt.
+            <br />
+            <br />
+            Für die unterschiedlichen Fächer haben wir verschiedene von uns
+            ausgewählte Lehrer*innen, die uns dabei unterstützen, dass wir bei
+            unserem selbstständigen Lernen die richtigen Schwerpunkte setzen,
+            außerdem beantworten sie ungeklärte Fragen und erstellen auf Wunsch
+            der Schüler*innen auch Probeklausuren.
+            <br />
+            <br />
+            Das Lehrer*innen-Schüler*innenverhältnis unterscheidet sich stark
+            von dem an »normalen« Schulen. Unsere Lehrkräfte sind Unterstützer,
+            die auf einer vertraulichen Ebene mit uns zusammenarbeiten.
+            Hierarchische Strukturen existieren bei uns nicht. Probleme und
+            Wünsche können jederzeit besprochen werden, um dann konstruktive
+            Lösungen zu finden.
+            <br />
+            <br />
+            Unser Unterricht ist meist kein reiner Frontalunterricht. Wir
+            entscheiden, wie er funktioniert, gestalten diesen mit und sind
+            aktiv Teil davon.
+            <br />
+            <br />
+            Im Großen und Ganzen sind unseren Unterrichten keine Grenzen
+            gesetzt. Dennoch orientieren wir uns natürlich am Lehrplan, um am
+            Ende gut vorbereitet ins Abitur gehen zu können. Die Inhalte unserer
+            Unterrichte sind so vermutlich meistens ähnlich, wie an „normalen“
+            Schulen.
+            <br />
+            <br />
+            In den Selbstlernstunden bleibt, wie auch im Unterricht selbst, Raum
+            für Gruppen- oder Einzelarbeit, Diskussionsrunden, Exkurse oder
+            Wiederholungen.
+            <br />
+            <br />
+            Dies eröffnet uns viele Möglichkeiten der Gruppenarbeit; z.B. können
+            nach dem Prinzip »learning by teaching« Schüler*innen, die
+            Unterrichtseinheiten bereits beherrschen, diese den anderen
+            Schüler*innen beibringen und so ihr eigenes Wissen festigen und das
+            des Gegenübers erweitern.
+            <br />
+            <br />
+            Wir haben deutlich weniger Unterricht als „normale“ Schulen. Dadurch
+            ist unser Unterricht höchst produktiv, da alle, die da sind, die
+            Zeit mit viel Eigenmotivation effektiv nutzen möchten. Auch ist der
+            Unterricht (bzw. das eigene Abitur) davon abhängig, dass ausreichend
+            selbständige Vorbereitung sowie Nachbereitung stattfindet.
+            <br />
+            <br />
+            Bei methodos ist jeder selbst für sein eigenes Lernen
+            verantwortlich. Niemand wird erinnert, überredet oder gar gezwungen
+            zu lernen. Jede*r lernt für sich selbst und die eigene Zukunft. Das
+            mag zunächst vielleicht etwas ungewohnt und schwierig klingen,
+            tatsächlich eröffnet es aber ein riesiges Feld an Möglichkeiten,
+            sich selbst weiterzuentwickeln und schafft gleichzeitig eine neue
+            Lernmotivation für jede*n Einzelne*n. Wir lernen nicht nur für das
+            Abitur, sondern auch für das Leben, für uns selbst und auch einfach
+            aus Spaß am Lernen.
+            <br />
+            <br />
+            Auch gibt es natürlich stetig die Möglichkeit sich gegenseitig zu
+            unterstützen. Wir sind schließlich auch eine Gruppe, die sich
+            gemeinsam auf den Weg zum Abitur gemacht hat. So können
+            beispielsweise auch Lerngruppen gebildet werden. Allein wird bei
+            methodos niemand gelassen.
+            <br />
+            <br />
+            Neben dem Abiturstoff lernen wir noch vieles andere. Da der gesamte
+            Verein, die Öffentlichkeitsarbeit und der Lernalltag von der Gruppe
+            organisiert werden, bildet sich der*die Einzelne automatisch auch in
+            diesen Bereichen weiter.
+            <br />
+            <br />
+            Das dritte große Lernfeld bei methodos ist das soziale Lernen in der
+            Gruppe. Damit der Verein funktioniert, muss jeder lernen,
+            zuverlässig zu sein, Aufgaben zu übernehmen und diese gewissenhaft
+            zu erledigen, sowie sich nach besten Möglichkeiten in die Gruppe
+            einzubringen. Gute Kommunikation ist unerlässlich. Auch muss die
+            Gruppe lernen, sich entstehenden Konflikten zu stellen und sich mit
+            ihnen auseinanderzusetzen, um dann Lösungen zu finden.
+          </p>
+          <br />
+          <h3>Interessantes zum Thema Lernen</h3>
+          <br />
+          <iframe
+            class="YT-Video"
+            src="https://www.youtube.com/embed/wX78iKhInsc"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+          <br />
+          <br />
+          <iframe
+            class="YT-Video"
+            src="https://www.youtube.com/embed/kFMZrEABdw4"
+            title="YouTube video player"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+    <section id="/verein" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Verein</h1>
+          <div class="box-line"></div>
+          <p>
+            Unser rechtlicher Rahmen ist ein gemeinnütziger Verein, durch den
+            wir uns rechtlich untereinander und mit dritten
+            Vertragspartner*innen absichern können. In unserem Verein tragen
+            ausschließlich wir, die Schüler*innen, die Verantwortung.
+            <br />
+            <br />
+            Der Vorstand besteht aus fünf Schüler*innen.
+            <br />
+            <br />
+            Alle Schüler*innen sind aktive Mitglieder und bilden damit das
+            entscheidungstragende Organ des Vereins. Der Verein organisiert sich
+            basisdemokratisch. Es findet wöchentlich eine „Orga“ statt, in
+            welcher alle wichtigen und relevanten Themen beraten, debattiert und
+            abgestimmt werden. So werden dort beispielsweise die Finanzen, der
+            Stundenplan, Bewerbungen und alles weitere besprochen. Auch können
+            Aufgaben von dort in kleinere Gruppen ausgelagert werden.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="/presse" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Presseartikel</h1>
+          <div class="box-line"></div>
+          <p>
+            <b>2014</b>
+            <br />
+            <br />
+            <a href=""></a>
+            Badische Zeitung
+            <a
+              href="http://www.badische-zeitung.de/freiburg/freiburger-methodos-schueler-pauken-in-der-ferienzeit-aufs-abi"
+              >"Freiburger Methodos-Schüler pauken in der Ferienzeit aufs
+              Abi"</a
+            >
+            <br />
+            <br />
+            <b>2013</b>
+            <br />
+            <br />
+            Badische Zeitung
+            <a
+              href="http://www.badische-zeitung.de/freiburg/feste-lernzeiten-gegen-das-chaos"
+              >"Feste Lernzeiten gegen das Chaos"</a
+            >
+            <br />
+            brandeins
+            <a
+              href="http://www.brandeins.de/archiv/2013/grenzen/lernen-machte-ploetzlich-spass.html"
+              >"Lernen machte plötzlich Spaß"</a
+            >
+            <br />
+            <br />
+            <b>2012</b>
+            <br />
+            <br />
+            Leserbrief Badische Zeitung
+            <a
+              href="http://www.badische-zeitung.de/leserbriefe-freiburg/die-schueler-sind-mutige-vorreiter-einer-anderen-lernkultur--60974007.html"
+              >"Die Schüler sind mutige Vorreiter einer anderen Lernkultur"</a
+            >
+            <br />
+            <br />
+            <b>2011</b>
+            <br />
+            <br />
+            f79 - Das Schülermagazin für Freiburg und Region
+            <a href="http://www.f79.jnbw.de/Schule%20&%20Projekte/13309"
+              >"Hier stellen wir die Lehrer ein"</a
+            >
+            <br />
+            dradio
+            <a href="http://www.dradio.de/dlf/sendungen/campus/1412596/"
+              >"Abi im Alleingang"</a
+            >
+            <br />
+            fudder
+            <a
+              href="http://fudder.de/artikel/2011/02/17/methodos-die-abi-selber-macher/"
+              >"Methodos: Die Abi-Selber-Macher"</a
+            >
+            <br />
+            Badische Zeitung
+            <a
+              href="http://www.badische-zeitung.de/freiburg/autonome-abiturienten-arbeiten-anders"
+              >"Autonome Abiturienten arbeiten anders"</a
+            >
+            <br />
+            <br />
+            <b>2010</b>
+            <br />
+            <br />
+            Süddeutsche.de
+            <a
+              href="http://www.sueddeutsche.de/karriere/abitur-selbst-gemacht-fleissige-rebellen-1.196994"
+              >"Fleißige Rebellen"</a
+            >
+            <br />
+            Süddeutsche.de
+            <a
+              href="http://www.sueddeutsche.de/karriere/schueler-und-ihr-traum-vom-lernen-die-selber-lerner-1.910491"
+              >"Die Selber-Lerner"</a
+            >
+            <br />
+            <br />
+            <b>2009</b>
+            <br />
+            <br />
+            Focus Online
+            <a
+              href="http://www.focus.de/schule/heft/aktuell-wir-rechnen-mit-50000-euro-bis-zum-abi_aid_233605.html"
+              >"Wir rechnen mit bis zu 50 000 Euro bis zum Abi"</a
+            >
+            <br />
+            <br />
+            <b>2008</b>
+            <br />
+            <br />
+            Focus Online
+            <a
+              href="http://www.focus.de/schule/lernen/schule/waldorf-aussteiger-abi-im-alleingang_aid_295736.html"
+              >"Abi im Alleingang"</a
+            >
+            <br />
+            <br />
+            <b>2007</b>
+            <br />
+            <br />
+            Stern.de
+            <a
+              href="http://www.stern.de/panorama/schueler-selbstversuch-raus-aus-dieser-passiven-rolle-598726.html"
+              >"Raus aus der passiven Rolle"</a
+            >
+            <br />
+            netzeitung.de
+            <a href="http://www.netzeitung.de/deutschland/723372.html"
+              >"Abitur ohne Schule"</a
+            >
+            <br />
+            Spiegel Online
+            <a
+              href="http://www.spiegel.de/schulspiegel/wissen/lernen-im-alleingang-wie-zehn-nicht-schueler-ihr-abi-machen-a-510332.html"
+              >"Lernen im Alleingang: Wie zehn Nicht-Schüler ihr Abi machen"</a
+            >
+            <br />
+            Frankfurter Allgemeine
+            <a
+              href="http://www.faz.net/aktuell/beruf-chance/campus/bildung-die-freiburger-schule-1459692.html"
+              >"Die Freiburger Schule"</a
+            >
+          </p>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col">
+            <h4>methodos</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aktuelles.html">Aktuelles</a></li>
+              <li><a href="buecher.html">Bücher</a></li>
+              <li><a href="impressum.html">Impressum</a></li>
+              <li>
+                <a href="datenschutzerklaerung.html">Datenschutzerklärung</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Über uns</h4>
+            <ul>
+              <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+              <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+              <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+              <li><a href="ueber_uns.html#/verein">Verein</a></li>
+              <li><a href="ueber_uns.html#/presse">Presse</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Mitglieder*innen</h4>
+            <ul>
+              <li>
+                <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+              </li>
+              <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+              <li><a href="mitglieder.html#/ehemalige">Ehemalige</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Unterstützen</h4>
+            <ul>
+              <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+              <li>
+                <a href="unterstuetzen.html#/foerdermitglieder*innen"
+                  >Fördermitglieder*innen</a
+                >
+              </li>
+              <li><a href="unterstuetzen.html#/sponsoren">Sponsoren</a></li>
+            </ul>
+            <div class="social-links">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope"></span
+              ></a>
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="copyright-text">
+          <p>
+            Copyright <i class="fa fa-copyright" aria-hidden="true"></i>
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+            Alle Rechte vorbehalten | Diese Webseite wurde erstellt von
+            <a href="http://janoschkoehler.de" target="_blank"
+              >Janosch Köhler</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/index.js"></script>
+    <script src="js/smoothscrolling.js"></script>
+  </body>
+</html>

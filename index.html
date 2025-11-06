@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css"
+      integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg=="
+      crossorigin="anonymous"
+    />
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-min.js"></script>
+    <script src="https://raw.githack.com/CristianDavideConte/universalSmoothScroll/master/js/universalsmoothscroll-ease-functions-min.js"></script>
+    <script
+      src="https://code.jquery.com/jquery-3.6.0.min.js"
+      integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4="
+      crossorigin="anonymous"
+    ></script>
+    <link rel="icon" href="icon/flavicon.ico" />
+    <title>methodos e.V.</title>
+  </head>
+  <body onload="init()">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/logo/methodos-logo_sw.png" alt="" />
+      </a>
+      <div class="bar">
+        <label for="btn" class="icon">
+          <span class="fa fa-bars"></span>
+        </label>
+      </div>
+      <input type="checkbox" id="btn" />
+      <ul class="menubar">
+        <li><a href="index.html" class="link">Home</a></li>
+        <li><a href="aktuelles.html" class="link">Aktuelles</a></li>
+        <li>
+          <label for="btn-1" class="show"
+            ><span><a href="ueber_uns.html">Über uns</a></span
+            ><span class="fa fa-plus ico1"></span
+          ></label>
+          <a href="ueber_uns.html">Über uns</a>
+          <input type="checkbox" id="btn-1" class="btn-1" />
+          <ul>
+            <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+            <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+            <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+            <li><a href="ueber_uns.html#/verein">Verein</a></li>
+            <li class="cornerA"><a href="ueber_uns.html#/presse">Presse</a></li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-2" class="show"
+            ><span><a href="mitglieder.html">Mitglieder*innen</a></span
+            ><span class="fa fa-plus ico2"></span
+          ></label>
+          <a href="mitglieder.html">Mitglieder*innen</a>
+          <input type="checkbox" id="btn-2" class="btn-2" />
+          <ul>
+            <li>
+              <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+            </li>
+            <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+            <li class="cornerA">
+              <a href="mitglieder.html#/ehemalige">Ehemalige</a>
+            </li>
+          </ul>
+        </li>
+        <li>
+          <label for="btn-3" class="show"
+            ><span><a href="unterstuetzen.html">Unterstützen</a></span
+            ><span class="fa fa-plus ico3"></span
+          ></label>
+          <a href="unterstuetzen.html">Unterstützen</a>
+          <input type="checkbox" id="btn-3" class="btn-3" />
+          <ul>
+            <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+            <li>
+              <a href="unterstuetzen.html#/fördermitglieder*innen"
+                >Fördermitglieder*innen</a
+              >
+            </li>
+            <li class="cornerA">
+              <a href="unterstuetzen.html#/sponsoren">Sponsoren</a>
+            </li>
+          </ul>
+        </li>
+        <li><a href="buecher.html" class="link">Bücher</a></li>
+        <li class="mobile">
+          <a href="mailto:methodos.ev@gmail.com"
+            ><span class="fa fa-envelope-o"></span
+          ></a>
+          <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+            ><span class="fa fa-instagram"></span
+          ></a>
+        </li>
+        <li>
+          <a class="desktop" href="#"><span class="fa fa-link"></span></a>
+          <ul>
+            <li class="iconlist">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope-o"></span
+              ></a>
+            </li>
+            <li class="iconlist cornerA">
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+    <section class="heroImage">
+      <img
+        id="i"
+        class="parallax-img"
+        src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1050&q=80"
+        alt=""
+      />
+      <div class="text-wrapper">
+        <svg
+          id="logo"
+          xmlns="http://www.w3.org/2000/svg"
+          viewBox="0 0 606.04 127.1"
+        >
+          <defs>
+            <style>
+              .st0 {
+                stroke: #fff;
+                stroke-linecap: square;
+                stroke-miterlimit: 10;
+                stroke-width: 4px;
+              }
+            </style>
+          </defs>
+          <path
+            class="st0"
+            d="M106,62.47v67.6H85.24v-65c0-3-.57-5.14-1.76-6.61A6.72,6.72,0,0,0,78,56.13a13.48,13.48,0,0,0-4.56,1,21,21,0,0,0-5,2.65l-.84.6v69.71H47.11v-65c0-3-.61-5.18-1.87-6.65a6.94,6.94,0,0,0-5.55-2.33,13.21,13.21,0,0,0-4.66,1,21.76,21.76,0,0,0-4.87,2.65l-.84.6v69.71H8.52V44.48h20.8v9.85L32.71,51a28.53,28.53,0,0,1,9.62-6.38,29,29,0,0,1,10.22-1.89,14.33,14.33,0,0,1,8.25,2.36,14.63,14.63,0,0,1,5.23,7l1.17,3.06,2.19-2.44A29.19,29.19,0,0,1,79.75,45a28.59,28.59,0,0,1,10.93-2.25,14.34,14.34,0,0,1,8,2.23,15,15,0,0,1,5.32,6.58A27,27,0,0,1,106,62.47Z"
+            transform="translate(-6.52 -6.52)"
+          />
+          <path
+            class="st0"
+            d="M144.33,86.82h36v-16c0-6.16-1-11.39-3.12-15.53a20.21,20.21,0,0,0-9-9.2c-4.09-2.11-9.34-3.18-15.59-3.18a35.36,35.36,0,0,0-15.78,3.28,22.55,22.55,0,0,0-9.91,9.33c-2.3,4.12-3.47,9.27-3.47,15.3V103.7a31.28,31.28,0,0,0,3.47,15.23,22.49,22.49,0,0,0,9.84,9.41,35.35,35.35,0,0,0,15.85,3.28c8.76,0,15.67-2.16,20.54-6.41s7.22-10.58,7.22-19V99.5H161V107a14.19,14.19,0,0,1-1,5.94,7.76,7.76,0,0,1-3.14,3.62,8.54,8.54,0,0,1-4.33,1.12,7.73,7.73,0,0,1-4.37-1.27,7.94,7.94,0,0,1-2.94-4.09,18.56,18.56,0,0,1-.89-6.25Zm0-17.37a22.46,22.46,0,0,1,.88-7.09A8.24,8.24,0,0,1,148,58.2a7.34,7.34,0,0,1,4.33-1.29,9.38,9.38,0,0,1,4.42,1A7.3,7.3,0,0,1,160,61.69a16.46,16.46,0,0,1,1,6.36V79H144.33Z"
+            transform="translate(-6.52 -6.52)"
+          />
+          <path
+            class="st0"
+            d="M237,114.17V130c-1.18.15-2.7.32-4.57.52a81.8,81.8,0,0,1-8.62.46c-6.36,0-11.28-.91-14.64-2.71a13.31,13.31,0,0,1-6.58-7.51,39.37,39.37,0,0,1-1.89-13V57.06H192V44.48h8.68V17.2h21.57V44.48H235V57.06H222.29v48.19c0,3.23,1,5.65,3,7.17a11,11,0,0,0,6.87,2.12,31,31,0,0,0,4-.25Z"
+            transform="translate(-6.52 -6.52)"
+          />
+          <path
+            class="st0"
+            d="M312.65,61.85v68.22H291.54V65.42a11.14,11.14,0,0,0-1.39-6c-.77-1.2-2.38-2.63-5.72-2.63a12.44,12.44,0,0,0-4.45,1,26.08,26.08,0,0,0-4.87,2.6l-.9.59v69.14H253.1V8.52h21.11V55.21l3.42-3.41A30.39,30.39,0,0,1,287.36,45a28.27,28.27,0,0,1,10.86-2.09,12.74,12.74,0,0,1,7.88,2.31,14.73,14.73,0,0,1,4.83,6.57A27.51,27.51,0,0,1,312.65,61.85Z"
+            transform="translate(-6.52 -6.52)"
+          />
+          <path
+            class="st0"
+            d="M385.16,55a22.28,22.28,0,0,0-10-9,42.32,42.32,0,0,0-31.65,0,21.8,21.8,0,0,0-10,9C331.17,59,330,64.1,330,70.22v34.1c0,6.12,1.19,11.26,3.53,15.27a21.87,21.87,0,0,0,10,9,42.32,42.32,0,0,0,31.65,0,22.36,22.36,0,0,0,10-9c2.39-4,3.6-9.14,3.6-15.25V70.22C388.76,64.11,387.55,59,385.16,55ZM367.8,106a29.1,29.1,0,0,1-.59,6.25,9,9,0,0,1-2.52,4.73,8.29,8.29,0,0,1-10.49,0,9.49,9.49,0,0,1-2.58-4.67,25.76,25.76,0,0,1-.68-6.31V68.52a25.85,25.85,0,0,1,.68-6.32,9.53,9.53,0,0,1,2.58-4.67,8.33,8.33,0,0,1,10.49,0,9.09,9.09,0,0,1,2.52,4.73,29.2,29.2,0,0,1,.59,6.26Z"
+            transform="translate(-6.52 -6.52)"
+          />
+          <path
+            class="st0"
+            d="M443.75,8.52V52.46l-3.32-2.9a29.16,29.16,0,0,0-7.69-4.86,21.71,21.71,0,0,0-8.66-1.77,16.2,16.2,0,0,0-10.25,3.15,19.45,19.45,0,0,0-6.32,9,40.32,40.32,0,0,0-2.2,14V106c0,8.59,1.68,15.12,5,19.38s7.75,6.21,13.77,6.21a18.16,18.16,0,0,0,8.1-2,33.67,33.67,0,0,0,8.18-5.93l3.39-3.26v9.68H465V8.52Zm0,107.8-1,.58a23.08,23.08,0,0,1-4,1.87,11.32,11.32,0,0,1-3.68.73,7.13,7.13,0,0,1-5.09-1.87,9.53,9.53,0,0,1-2.57-4.49,20.85,20.85,0,0,1-.69-5.56V66.35a16.34,16.34,0,0,1,1.79-7.85,7.22,7.22,0,0,1,6.72-3.92,11.59,11.59,0,0,1,3.93.74,32.05,32.05,0,0,1,3.47,1.49l1.11.55Z"
+            transform="translate(-6.52 -6.52)"
+          />
+          <path
+            class="st0"
+            d="M538,55a22.25,22.25,0,0,0-10-9,42.32,42.32,0,0,0-31.65,0,21.85,21.85,0,0,0-10,9c-2.34,4-3.52,9.15-3.52,15.27v34.1c0,6.12,1.18,11.26,3.52,15.27a21.92,21.92,0,0,0,10,9,42.32,42.32,0,0,0,31.65,0,22.33,22.33,0,0,0,10-9c2.38-4,3.59-9.14,3.59-15.25V70.22C541.58,64.11,540.37,59,538,55ZM520.63,106a29.1,29.1,0,0,1-.59,6.25,9.12,9.12,0,0,1-2.52,4.73,8.3,8.3,0,0,1-10.5,0,9.55,9.55,0,0,1-2.57-4.67,25.25,25.25,0,0,1-.69-6.31V68.52a25.33,25.33,0,0,1,.69-6.32A9.6,9.6,0,0,1,507,57.53a8.34,8.34,0,0,1,10.5,0A9.16,9.16,0,0,1,520,62.26a29.2,29.2,0,0,1,.59,6.26Z"
+            transform="translate(-6.52 -6.52)"
+          />
+          <path
+            class="st0"
+            d="M610.56,109.28a20.57,20.57,0,0,1-3.51,12.1,22.32,22.32,0,0,1-9.33,7.62,30.78,30.78,0,0,1-12.6,2.62c-7.41,0-13.63-1.66-18.49-4.93-4.47-3-8.26-7.89-11.28-14.52l13.55-6a30.44,30.44,0,0,0,5.4,8.27,12,12,0,0,0,8.81,4.11,8.64,8.64,0,0,0,5.7-1.71,6.25,6.25,0,0,0,2.19-4.94,11.38,11.38,0,0,0-3.25-7.87,107.46,107.46,0,0,0-9.87-8.86l-6.5-5.41a66.82,66.82,0,0,1-10.91-11.36,21.38,21.38,0,0,1-3.73-12.85,20.43,20.43,0,0,1,3.45-11.74,23.81,23.81,0,0,1,9.38-8,28.86,28.86,0,0,1,12.76-2.89c6.83,0,12.61,1.88,17.19,5.59a29.22,29.22,0,0,1,9.24,14.4L596,68.74a32.78,32.78,0,0,0-2-4.17,20.46,20.46,0,0,0-4.55-5.49A9.92,9.92,0,0,0,583,56.6a7.47,7.47,0,0,0-5.33,1.94,6.83,6.83,0,0,0-2.09,5.17c0,2.5,1.31,5.11,3.9,7.75a114.32,114.32,0,0,0,9.36,8.35l6.36,5.58c2.53,2.13,5.05,4.44,7.47,6.86a33.35,33.35,0,0,1,5.77,7.74A19.51,19.51,0,0,1,610.56,109.28Z"
+            transform="translate(-6.52 -6.52)"
+          />
+        </svg>
+        <h1 class="sub-headline">Selbstständig zum Abitur</h1>
+      </div>
+      <a class="scroll-down" href="#/home"><span></span></a>
+      <div class="mask desktop">
+        <div class="infoBlock">
+          <div class="square">
+            <span></span>
+            <span></span>
+            <span></span>
+            <div class="infoContent">
+              <h2>Save the Date</h2>
+              <h3>Infoabend am 11.02</h3>
+              <p>
+                Auch dieses Jahr veranstalten wir wieder einen Infoabend, um
+                Interessierten die Möglichkeit zu geben, einen Einblick in
+                Methodos zu bekommen.
+                <b
+                  >Am 11. Feb. 2022, um 17:00 Uhr im Kolping Bildungswerk
+                  (Bertoldstraße 55)</b
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="/home" class="contentSection">
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Was ist methodos?</h1>
+          <div class="box-line"></div>
+          <p>
+            Wir sind eine Gruppe junger Menschen, die sich zusammen gefunden
+            haben, um sich selbstständig auf das Abitur vorzubereiten. Zu diesem
+            Zweck treffen wir uns täglich und haben Lehrer*innen eingestellt,
+            die uns unterstützen und zur Seite stehen.
+            <br />
+            <br />
+            Die Organisation wird komplett von uns übernommen. Hierbei lernen
+            wir Verantwortung zu tragen und im Team zu arbeiten.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="block-section">
+        <div class="block">
+          <h1 class="box-title">Unterstützen Sie uns!</h1>
+          <div class="box-line"></div>
+          <p>
+            Seit vielen Jahren finanziert methodos sich unter anderem durch Spenden. Jedes Jahr werden wieder neue Förder*innen gesucht, durch welche methodos ein fortlaufendes Projekt bleiben kann. Unterstürzen sie uns jetzt mit ihrer Spende.
+            <br />
+            <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+              <input type="hidden" name="cmd" value="_s-xclick">
+              <input type="hidden" name="hosted_button_id" value="VCXMSCWQ8ZKL4">
+              <input class="cfButton2" type="submit" value="Spenden" name="submit">
+              <img alt="" border="0" src="https://www.paypalobjects.com/de_DE/i/scr/pixel.gif" width="1" height="1">
+            </form>
+          </p>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="row">
+          <div class="footer-col">
+            <h4>methodos</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aktuelles.html">Aktuelles</a></li>
+              <li><a href="buecher.html">Bücher</a></li>
+              <li><a href="impressum.html">Impressum</a></li>
+              <li>
+                <a href="datenschutzerklaerung.html">Datenschutzerklärung</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Über uns</h4>
+            <ul>
+              <li><a href="ueber_uns.html#/geschichte">Geschichte</a></li>
+              <li><a href="ueber_uns.html#/mitmachen">Mitmachen</a></li>
+              <li><a href="ueber_uns.html#/lernen">Lernen</a></li>
+              <li><a href="ueber_uns.html#/verein">Verein</a></li>
+              <li><a href="ueber_uns.html#/presse">Presse</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Mitglieder*innen</h4>
+            <ul>
+              <li>
+                <a href="mitglieder.html#/mitglieder*innen">Mitglieder*innen</a>
+              </li>
+              <li><a href="mitglieder.html#/lehrer*innen">Lehrer*innen</a></li>
+              <li><a href="mitglieder.html#/ehemalige">Ehemalige</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Unterstützen</h4>
+            <ul>
+              <li><a href="unterstuetzen.html#/spende">Spende</a></li>
+              <li>
+                <a href="unterstuetzen.html#/fördermitglieder*innen"
+                  >Fördermitglieder*innen</a
+                >
+              </li>
+              <li><a href="unterstuetzen.html#/sponsoren">Sponsoren</a></li>
+            </ul>
+            <div class="social-links">
+              <a href="mailto:methodos.ev@gmail.com"
+                ><span class="fa fa-envelope"></span
+              ></a>
+              <a href="https://www.instagram.com/methodos.ev/" target="_blank"
+                ><span class="fa fa-instagram"></span
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="copyright-text">
+          <p>
+            Copyright <i class="fa fa-copyright" aria-hidden="true"></i>
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+            Alle Rechte vorbehalten | Diese Webseite wurde erstellt von
+            <a href="http://janoschkoehler.de" target="_blank"
+              >Janosch Köhler</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/index.js"></script>
+    <script src="js/smoothscrolling.js"></script>
+  </body>
+</html>
